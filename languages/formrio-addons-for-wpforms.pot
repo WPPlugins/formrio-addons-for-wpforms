@@ -1,0 +1,2825 @@
+# Copyright (C) 2026 Ataur Rahman
+# This file is distributed under the GPLv2.
+msgid ""
+msgstr ""
+"Project-Id-Version: Formrio Addons for WPForms 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/formrio-addons-for-wpforms\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-09-27T15:58:03+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.11.0\n"
+"X-Domain: formrio-addons-for-wpforms\n"
+
+#. Plugin Name of the plugin
+#: formrio-addons-for-wpforms.php
+#: includes/Admin.php:57
+#: includes/Main.php:118
+#: assets/js/dashboard.js:22
+#: assets/js/dashboard.js:29
+msgid "Formrio Addons for WPForms"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: formrio-addons-for-wpforms.php
+msgid "https://wordpress.org/plugins/formrio-addons-for-wpforms/"
+msgstr ""
+
+#. Description of the plugin
+#: formrio-addons-for-wpforms.php
+msgid "All-in-one enhancement suite to supercharge WPForms."
+msgstr ""
+
+#. Author of the plugin
+#: formrio-addons-for-wpforms.php
+msgid "Ataur Rahman"
+msgstr ""
+
+#. Author URI of the plugin
+#: formrio-addons-for-wpforms.php
+msgid "https://profiles.wordpress.org/ataurwp/"
+msgstr ""
+
+#: includes/addons/address.php:22
+#: assets/js/dashboard.js:15
+msgid "Address"
+msgstr ""
+
+#: includes/addons/address.php:46
+#: includes/addons/phone.php:49
+msgid "International"
+msgstr ""
+
+#: includes/addons/address.php:47
+#: includes/addons/phone.php:51
+msgid "US"
+msgstr ""
+
+#: includes/addons/address.php:56
+#: includes/addons/country-list.php:59
+#: includes/addons/date-time.php:53
+#: includes/addons/phone.php:60
+#: includes/addons/restrict-date.php:95
+msgid "Format"
+msgstr ""
+
+#: includes/addons/address.php:57
+#: includes/addons/phone.php:61
+msgid "Select format for the phone field"
+msgstr ""
+
+#: includes/addons/address.php:115
+#: includes/addons/address.php:116
+#: includes/addons/address.php:190
+#: includes/addons/address.php:192
+msgid "Address Line 1"
+msgstr ""
+
+#: includes/addons/address.php:124
+#: includes/addons/address.php:125
+#: includes/addons/address.php:201
+#: includes/addons/address.php:202
+msgid "Address Line 2"
+msgstr ""
+
+#: includes/addons/address.php:133
+#: includes/addons/address.php:134
+#: includes/addons/address.php:211
+#: includes/addons/address.php:213
+msgid "City"
+msgstr ""
+
+#: includes/addons/address.php:140
+#: includes/addons/address.php:141
+#: includes/addons/address.php:232
+msgid "State"
+msgstr ""
+
+#: includes/addons/address.php:153
+#: includes/addons/address.php:154
+#: includes/addons/address.php:239
+#: includes/addons/address.php:241
+#: includes/addons/address.php:252
+#: includes/addons/address.php:254
+msgid "ZIP"
+msgstr ""
+
+#: includes/addons/address.php:158
+#: includes/addons/address.php:159
+#: includes/addons/address.php:273
+msgid "Country"
+msgstr ""
+
+#: includes/addons/address.php:224
+msgid "Select State"
+msgstr ""
+
+#: includes/addons/address.php:265
+#: includes/addons/country-list.php:146
+msgid "Select Country"
+msgstr ""
+
+#: includes/addons/address.php:297
+msgid "Please complete the required address fields."
+msgstr ""
+
+#: includes/addons/country-list.php:22
+#: assets/js/dashboard.js:15
+msgid "Country List"
+msgstr ""
+
+#: includes/addons/country-list.php:49
+msgid "List"
+msgstr ""
+
+#: includes/addons/country-list.php:50
+#: includes/addons/phone.php:50
+msgid "Smart"
+msgstr ""
+
+#: includes/addons/country-list.php:60
+msgid "Select field for the country field."
+msgstr ""
+
+#: includes/addons/country-list.php:94
+msgid "Default Country (Pro)"
+msgstr ""
+
+#: includes/addons/country-list.php:95
+#: includes/addons/phone.php:116
+msgid "Choose default country"
+msgstr ""
+
+#: includes/addons/date-time.php:21
+#: assets/js/dashboard.js:15
+msgid "Date Time"
+msgstr ""
+
+#: includes/addons/date-time.php:44
+msgid "Y-m-d H:i A - (Ex: 2026-09-28 20:55 PM)"
+msgstr ""
+
+#: includes/addons/date-time.php:54
+msgid "Choose date time format for this field"
+msgstr ""
+
+#: includes/addons/date-time.php:184
+msgid "Please enter a valid date/time format."
+msgstr ""
+
+#: includes/addons/dynamic-text.php:24
+#: assets/js/dashboard.js:15
+msgid "Dynamic Text"
+msgstr ""
+
+#: includes/addons/dynamic-text.php:54
+msgid "Show"
+msgstr ""
+
+#: includes/addons/dynamic-text.php:55
+msgid "Hidden"
+msgstr ""
+
+#: includes/addons/dynamic-text.php:56
+msgid "Disable"
+msgstr ""
+
+#: includes/addons/dynamic-text.php:65
+msgid "Visibility"
+msgstr ""
+
+#: includes/addons/dynamic-text.php:66
+msgid "Select the field visibilty."
+msgstr ""
+
+#: includes/addons/dynamic-text.php:91
+msgid "Select"
+msgstr ""
+
+#: includes/addons/dynamic-text.php:92
+msgid "URL GET Parameter"
+msgstr ""
+
+#: includes/addons/dynamic-text.php:93
+msgid "Admin Email"
+msgstr ""
+
+#: includes/addons/dynamic-text.php:94
+msgid "Site URL"
+msgstr ""
+
+#: includes/addons/dynamic-text.php:95
+msgid "IP Address"
+msgstr ""
+
+#: includes/addons/dynamic-text.php:96
+#: includes/Entries.php:613
+#: assets/js/entries.js:439
+msgid "Date"
+msgstr ""
+
+#: includes/addons/dynamic-text.php:97
+msgid "Embedded Post/Page ID"
+msgstr ""
+
+#: includes/addons/dynamic-text.php:98
+msgid "Embedded Post/Page Title"
+msgstr ""
+
+#: includes/addons/dynamic-text.php:99
+msgid "Embedded URL"
+msgstr ""
+
+#: includes/addons/dynamic-text.php:100
+msgid "Post Meta"
+msgstr ""
+
+#: includes/addons/dynamic-text.php:101
+msgid "HTTP Referrer URL"
+msgstr ""
+
+#: includes/addons/dynamic-text.php:102
+msgid "User ID"
+msgstr ""
+
+#: includes/addons/dynamic-text.php:103
+msgid "User Email"
+msgstr ""
+
+#: includes/addons/dynamic-text.php:104
+msgid "User Display Name"
+msgstr ""
+
+#: includes/addons/dynamic-text.php:105
+msgid "User First Name"
+msgstr ""
+
+#: includes/addons/dynamic-text.php:106
+msgid "User Last Name"
+msgstr ""
+
+#: includes/addons/dynamic-text.php:107
+msgid "User Login"
+msgstr ""
+
+#: includes/addons/dynamic-text.php:108
+msgid "User Meta"
+msgstr ""
+
+#: includes/addons/dynamic-text.php:110
+msgid "Current Time"
+msgstr ""
+
+#: includes/addons/dynamic-text.php:111
+msgid "Current Timestamp"
+msgstr ""
+
+#: includes/addons/dynamic-text.php:112
+#: includes/addons/restrict-date.php:144
+#: includes/addons/restrict-date.php:277
+msgid "Current Date"
+msgstr ""
+
+#: includes/addons/dynamic-text.php:113
+msgid "User Agent"
+msgstr ""
+
+#: includes/addons/dynamic-text.php:114
+msgid "User Role"
+msgstr ""
+
+#: includes/addons/dynamic-text.php:115
+msgid "User Registration Date"
+msgstr ""
+
+#: includes/addons/dynamic-text.php:116
+msgid "Order ID"
+msgstr ""
+
+#: includes/addons/dynamic-text.php:117
+msgid "Order Total"
+msgstr ""
+
+#: includes/addons/dynamic-text.php:118
+msgid "Order Date"
+msgstr ""
+
+#: includes/addons/dynamic-text.php:119
+msgid "Order Status"
+msgstr ""
+
+#: includes/addons/dynamic-text.php:120
+msgid "Random Number"
+msgstr ""
+
+#: includes/addons/dynamic-text.php:121
+msgid "Random String"
+msgstr ""
+
+#: includes/addons/dynamic-text.php:122
+msgid "Server Hostname"
+msgstr ""
+
+#: includes/addons/dynamic-text.php:123
+msgid "Is Logged In"
+msgstr ""
+
+#: includes/addons/dynamic-text.php:124
+msgid "Query Variable"
+msgstr ""
+
+#: includes/addons/dynamic-text.php:125
+msgid "Cookie"
+msgstr ""
+
+#: includes/addons/dynamic-text.php:126
+msgid "Session"
+msgstr ""
+
+#: includes/addons/dynamic-text.php:135
+msgid "Dynamic Value"
+msgstr ""
+
+#: includes/addons/dynamic-text.php:136
+msgid "Choose the dynamic value"
+msgstr ""
+
+#: includes/addons/dynamic-text.php:165
+#: includes/addons/dynamic-text.php:177
+msgid "Dynamic Key"
+msgstr ""
+
+#: includes/addons/dynamic-text.php:166
+msgid "Choose the dynamic key"
+msgstr ""
+
+#: includes/addons/hidden-field.php:22
+#: assets/js/dashboard.js:15
+msgid "Hidden Field"
+msgstr ""
+
+#: includes/addons/hidden-field.php:41
+msgid "Enter text for the internal field label. This is never displayed on the front-end, but it is used to identify the field in entries and notification emails."
+msgstr ""
+
+#: includes/addons/hidden-field.php:72
+msgid "Hidden field (not visible to users)"
+msgstr ""
+
+#: includes/addons/honeypot.php:22
+#: assets/js/dashboard.js:15
+msgid "Honeypot"
+msgstr ""
+
+#: includes/addons/honeypot.php:59
+msgid "Honeypot field (hidden)"
+msgstr ""
+
+#: includes/addons/honeypot.php:85
+msgid "Spam detected."
+msgstr ""
+
+#: includes/addons/iban.php:22
+#: assets/js/dashboard.js:15
+msgid "IBAN"
+msgstr ""
+
+#: includes/addons/iban.php:61
+msgid "Allowed IBAN Country"
+msgstr ""
+
+#: includes/addons/iban.php:62
+msgid "Select allowed IBAN country"
+msgstr ""
+
+#: includes/addons/iban.php:63
+msgid "Restrict IBAN to a specific country. Leave blank to allow all countries."
+msgstr ""
+
+#: includes/addons/iban.php:106
+msgid "Input Mask"
+msgstr ""
+
+#: includes/addons/iban.php:107
+msgid "Enter your custom input mask."
+msgstr ""
+
+#: includes/addons/iban.php:108
+msgid "See Examples & Docs"
+msgstr ""
+
+#: includes/addons/iban.php:230
+msgid "Invalid IBAN"
+msgstr ""
+
+#: includes/addons/phone.php:22
+msgid "Phone Number"
+msgstr ""
+
+#: includes/addons/phone.php:96
+msgid "Determine by visitor location (GeoIP)"
+msgstr ""
+
+#: includes/addons/phone.php:97
+#: includes/addons/phone.php:147
+msgid "Click here to enable frontend validation."
+msgstr ""
+
+#: includes/addons/phone.php:115
+msgid "Default Country"
+msgstr ""
+
+#: includes/addons/phone.php:146
+msgid "Enable frontend validation"
+msgstr ""
+
+#: includes/addons/phone.php:237
+msgid "Please enter a valid phone number."
+msgstr ""
+
+#: includes/addons/restrict-date.php:22
+#: assets/js/dashboard.js:15
+msgid "Restrict Date"
+msgstr ""
+
+#: includes/addons/restrict-date.php:77
+msgid "yy-mm-dd (2025-09-22)"
+msgstr ""
+
+#: includes/addons/restrict-date.php:78
+msgid "dd/mm/yy (22/09/2025)"
+msgstr ""
+
+#: includes/addons/restrict-date.php:79
+msgid "mm/dd/yy (09/22/2025)"
+msgstr ""
+
+#: includes/addons/restrict-date.php:80
+msgid "dd-M-yy (22-Sep-2025)"
+msgstr ""
+
+#: includes/addons/restrict-date.php:81
+msgid "D, d M, yy (Mon, 22 Sep, 2025)"
+msgstr ""
+
+#: includes/addons/restrict-date.php:82
+msgid "d MM, yy (22 September, 2025)"
+msgstr ""
+
+#: includes/addons/restrict-date.php:83
+msgid "DD, d MM yy (Monday, 22 September 2025)"
+msgstr ""
+
+#: includes/addons/restrict-date.php:84
+msgid "o (Day of year: 265)"
+msgstr ""
+
+#: includes/addons/restrict-date.php:85
+msgid "@ (Unix timestamp ms)"
+msgstr ""
+
+#: includes/addons/restrict-date.php:86
+msgid "yy (2025)"
+msgstr ""
+
+#: includes/addons/restrict-date.php:96
+msgid "Select format for the restrict date field"
+msgstr ""
+
+#: includes/addons/restrict-date.php:129
+msgid "Min Date"
+msgstr ""
+
+#: includes/addons/restrict-date.php:130
+msgid "Select min date for the restrict date field"
+msgstr ""
+
+#: includes/addons/restrict-date.php:143
+#: includes/addons/restrict-date.php:276
+msgid "None"
+msgstr ""
+
+#: includes/addons/restrict-date.php:145
+#: includes/addons/restrict-date.php:227
+msgid "Pick Min Date"
+msgstr ""
+
+#: includes/addons/restrict-date.php:164
+msgid "Min Current Date"
+msgstr ""
+
+#: includes/addons/restrict-date.php:165
+#: includes/addons/restrict-date.php:192
+#: includes/addons/restrict-date.php:203
+#: includes/addons/restrict-date.php:298
+#: includes/addons/restrict-date.php:325
+#: includes/addons/restrict-date.php:336
+msgid "Select current date for the restrict date field"
+msgstr ""
+
+#: includes/addons/restrict-date.php:177
+#: includes/addons/restrict-date.php:310
+msgid "Select current date adjust type for the restrict date field"
+msgstr ""
+
+#: includes/addons/restrict-date.php:179
+#: includes/addons/restrict-date.php:312
+msgid "Plus (+)"
+msgstr ""
+
+#: includes/addons/restrict-date.php:180
+#: includes/addons/restrict-date.php:313
+msgid "Minus (-)"
+msgstr ""
+
+#: includes/addons/restrict-date.php:205
+#: includes/addons/restrict-date.php:338
+msgid "Days"
+msgstr ""
+
+#: includes/addons/restrict-date.php:206
+#: includes/addons/restrict-date.php:339
+msgid "Months"
+msgstr ""
+
+#: includes/addons/restrict-date.php:207
+#: includes/addons/restrict-date.php:340
+msgid "Years"
+msgstr ""
+
+#: includes/addons/restrict-date.php:228
+#: includes/addons/restrict-date.php:239
+msgid "Select Minimum Date for the restrict date field"
+msgstr ""
+
+#: includes/addons/restrict-date.php:262
+msgid "Max Date"
+msgstr ""
+
+#: includes/addons/restrict-date.php:263
+msgid "Select max date for the restrict date field"
+msgstr ""
+
+#: includes/addons/restrict-date.php:278
+#: includes/addons/restrict-date.php:360
+msgid "Pick Max Date"
+msgstr ""
+
+#: includes/addons/restrict-date.php:297
+msgid "Max Current Date"
+msgstr ""
+
+#: includes/addons/restrict-date.php:361
+#: includes/addons/restrict-date.php:372
+msgid "Select Maximum Date for the restrict date field"
+msgstr ""
+
+#: includes/addons/restrict-date.php:391
+msgid "Unavailable Week Days"
+msgstr ""
+
+#: includes/addons/restrict-date.php:392
+#: includes/addons/restrict-date.php:405
+msgid "Select week days for the restrict date field"
+msgstr ""
+
+#: includes/addons/restrict-date.php:407
+msgid "Sunday"
+msgstr ""
+
+#: includes/addons/restrict-date.php:408
+msgid "Monday"
+msgstr ""
+
+#: includes/addons/restrict-date.php:409
+msgid "Tuesday"
+msgstr ""
+
+#: includes/addons/restrict-date.php:410
+msgid "Wednesday"
+msgstr ""
+
+#: includes/addons/restrict-date.php:411
+msgid "Thursday"
+msgstr ""
+
+#: includes/addons/restrict-date.php:412
+msgid "Friday"
+msgstr ""
+
+#: includes/addons/restrict-date.php:413
+msgid "Saturday"
+msgstr ""
+
+#: includes/addons/restrict-date.php:433
+msgid "Exclude Days"
+msgstr ""
+
+#: includes/addons/restrict-date.php:434
+msgid "Enter each option in a separate line (format : yyyy-mm-dd). For example 2025-09-27"
+msgstr ""
+
+#: includes/addons/restrict-date.php:445
+msgid "Select days for the restrict date field"
+msgstr ""
+
+#: includes/addons/section-divider.php:22
+#: assets/js/dashboard.js:15
+msgid "Section Divider"
+msgstr ""
+
+#: includes/addons/section-divider.php:49
+#: includes/addons/section-divider.php:77
+msgid "lorem ipsum dolor sit amet."
+msgstr ""
+
+#: includes/addons/simple-captcha.php:22
+#: assets/js/dashboard.js:15
+msgid "Simple Captcha"
+msgstr ""
+
+#: includes/addons/simple-captcha.php:40
+msgid "Enter your question here."
+msgstr ""
+
+#: includes/addons/simple-captcha.php:55
+msgid "Answers"
+msgstr ""
+
+#: includes/addons/simple-captcha.php:56
+msgid "Enter one or multiple valid answers. Each in a new line."
+msgstr ""
+
+#: includes/addons/simple-captcha.php:84
+msgid "Custom error message"
+msgstr ""
+
+#: includes/addons/simple-captcha.php:85
+msgid "Enter the message you want to show when the user has not entered a correct answer. Leave empty for the default message."
+msgstr ""
+
+#: includes/addons/simple-captcha.php:180
+msgid "Please answer the question correctly."
+msgstr ""
+
+#: includes/addons/star-rating.php:26
+#: assets/js/dashboard.js:15
+msgid "Star Rating"
+msgstr ""
+
+#: includes/addons/star-rating.php:53
+msgid "2"
+msgstr ""
+
+#: includes/addons/star-rating.php:54
+msgid "3"
+msgstr ""
+
+#: includes/addons/star-rating.php:55
+msgid "4"
+msgstr ""
+
+#: includes/addons/star-rating.php:56
+msgid "5"
+msgstr ""
+
+#: includes/addons/star-rating.php:57
+msgid "6"
+msgstr ""
+
+#: includes/addons/star-rating.php:58
+msgid "7"
+msgstr ""
+
+#: includes/addons/star-rating.php:59
+msgid "8"
+msgstr ""
+
+#: includes/addons/star-rating.php:60
+msgid "9"
+msgstr ""
+
+#: includes/addons/star-rating.php:61
+msgid "10"
+msgstr ""
+
+#: includes/addons/star-rating.php:70
+msgid "Scale"
+msgstr ""
+
+#: includes/addons/star-rating.php:71
+msgid "Select scale for the star rating field"
+msgstr ""
+
+#: includes/addons/star-rating.php:105
+msgid "Star"
+msgstr ""
+
+#: includes/addons/star-rating.php:106
+msgid "Heart"
+msgstr ""
+
+#: includes/addons/star-rating.php:107
+msgid "Thumbs Up"
+msgstr ""
+
+#: includes/addons/star-rating.php:108
+msgid "Smiley"
+msgstr ""
+
+#: includes/addons/star-rating.php:109
+msgid "OK"
+msgstr ""
+
+#: includes/addons/star-rating.php:118
+msgid "Icon"
+msgstr ""
+
+#: includes/addons/star-rating.php:119
+msgid "Select icon for the star rating field"
+msgstr ""
+
+#: includes/addons/star-rating.php:145
+msgid "Default"
+msgstr ""
+
+#: includes/addons/star-rating.php:146
+msgid "Style 1"
+msgstr ""
+
+#: includes/addons/star-rating.php:147
+msgid "Style 2"
+msgstr ""
+
+#: includes/addons/star-rating.php:156
+msgid "Style"
+msgstr ""
+
+#: includes/addons/star-rating.php:157
+msgid "Select style for the star rating field"
+msgstr ""
+
+#: includes/addons/star-rating.php:183
+msgid "Small"
+msgstr ""
+
+#: includes/addons/star-rating.php:184
+msgid "Medium"
+msgstr ""
+
+#: includes/addons/star-rating.php:185
+msgid "Large"
+msgstr ""
+
+#: includes/addons/star-rating.php:194
+msgid "Size"
+msgstr ""
+
+#: includes/addons/star-rating.php:195
+msgid "Select icon size for the star rating field"
+msgstr ""
+
+#: includes/addons/telegram.php:85
+#: includes/panels/class-telegram-panel.php:34
+#: assets/js/dashboard.js:15
+msgid "Telegram"
+msgstr ""
+
+#. translators: %s: field ID.
+#: includes/addons/telegram.php:259
+#: includes/addons/webhooks.php:263
+#: includes/Entries.php:227
+msgid "Field #%s"
+msgstr ""
+
+#: includes/addons/telegram.php:270
+msgid "Entry ID"
+msgstr ""
+
+#: includes/addons/telegram.php:271
+msgid "Submitted"
+msgstr ""
+
+#: includes/addons/telegram.php:289
+msgid "Missing bot token, channel ID, or message."
+msgstr ""
+
+#: includes/addons/telegram.php:314
+#: includes/addons/webhooks.php:360
+#: includes/Entries.php:257
+#: includes/Entries.php:307
+#: includes/Entries.php:386
+#: includes/Entries.php:438
+#: includes/Entries.php:475
+#: includes/Entries.php:511
+msgid "Invalid nonce."
+msgstr ""
+
+#: includes/addons/telegram.php:318
+#: includes/addons/webhooks.php:364
+#: includes/Entries.php:261
+#: includes/Entries.php:311
+#: includes/Entries.php:390
+#: includes/Entries.php:442
+#: includes/Entries.php:479
+#: includes/Entries.php:515
+msgid "You do not have permission to do this."
+msgstr ""
+
+#: includes/addons/telegram.php:326
+#: assets/js/builder.js:1
+msgid "Please enter both a Bot Token and a Channel ID first."
+msgstr ""
+
+#: includes/addons/telegram.php:331
+#: includes/addons/webhooks.php:385
+msgid "Name"
+msgstr ""
+
+#: includes/addons/telegram.php:332
+#: includes/addons/webhooks.php:385
+msgid "Jane Doe"
+msgstr ""
+
+#: includes/addons/telegram.php:335
+#: includes/addons/webhooks.php:386
+msgid "Email"
+msgstr ""
+
+#: includes/addons/telegram.php:351
+msgid "Telegram rejected the request."
+msgstr ""
+
+#: includes/addons/telegram.php:356
+msgid "Test message sent — check your Telegram chat."
+msgstr ""
+
+#: includes/addons/webhooks.php:81
+#: includes/panels/class-webhooks-panel.php:48
+#: assets/js/dashboard.js:15
+msgid "Webhooks"
+msgstr ""
+
+#: includes/addons/webhooks.php:117
+msgid "(copy)"
+msgstr ""
+
+#: includes/addons/webhooks.php:118
+msgid "Unnamed Webhook"
+msgstr ""
+
+#: includes/addons/webhooks.php:119
+msgid "Are you sure you want to delete this webhook?"
+msgstr ""
+
+#: includes/addons/webhooks.php:312
+msgid "Invalid webhook URL."
+msgstr ""
+
+#: includes/addons/webhooks.php:376
+#: assets/js/builder.js:1
+msgid "Please enter a URL first."
+msgstr ""
+
+#: includes/addons/webhooks.php:381
+msgid "Test Form"
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: includes/addons/webhooks.php:405
+msgid "Request sent — received HTTP %d."
+msgstr ""
+
+#: includes/addons/website-url.php:22
+msgid "Website / URL"
+msgstr ""
+
+#: includes/addons/website-url.php:93
+msgid "https://example.com"
+msgstr ""
+
+#: includes/addons/website-url.php:134
+msgid "Please enter a valid website URL."
+msgstr ""
+
+#: includes/Admin.php:60
+msgid "Formrio Addons"
+msgstr ""
+
+#: includes/Admin.php:61
+#: includes/Entries.php:136
+msgid "FAWPF!"
+msgstr ""
+
+#: includes/Ajax.php:36
+#: includes/Ajax.php:64
+#: includes/Ajax.php:112
+#: includes/Ajax.php:199
+#: includes/Ajax.php:211
+msgid "Invalid nonce"
+msgstr ""
+
+#: includes/Ajax.php:40
+msgid "You do not have permission to do this"
+msgstr ""
+
+#: includes/Ajax.php:69
+msgid "You do not have permission to export data"
+msgstr ""
+
+#: includes/Ajax.php:117
+msgid "You do not have permission to import data"
+msgstr ""
+
+#: includes/Ajax.php:204
+msgid "You do not have permission to update this player"
+msgstr ""
+
+#: includes/Entries.php:132
+#: includes/Entries.php:135
+#: assets/js/entries.js:439
+msgid "Entries"
+msgstr ""
+
+#: includes/Entries.php:148
+msgid "You do not have permission to access this page."
+msgstr ""
+
+#: includes/Entries.php:398
+msgid "Invalid entry ID."
+msgstr ""
+
+#: includes/Entries.php:407
+msgid "Entry not found."
+msgstr ""
+
+#: includes/Entries.php:451
+#: includes/Entries.php:487
+msgid "No entries selected."
+msgstr ""
+
+#: includes/Entries.php:570
+msgid "Invalid or expired export link."
+msgstr ""
+
+#: includes/Entries.php:574
+msgid "You do not have permission to export this data."
+msgstr ""
+
+#: includes/Entries.php:590
+msgid "Please select a form to export."
+msgstr ""
+
+#: includes/Entries.php:613
+#: assets/js/entries.js:439
+msgid "Status"
+msgstr ""
+
+#: includes/Entries.php:624
+#: assets/js/entries.js:418
+#: assets/js/entries.js:439
+msgid "Read"
+msgstr ""
+
+#: includes/Entries.php:624
+#: assets/js/entries.js:418
+#: assets/js/entries.js:439
+msgid "Unread"
+msgstr ""
+
+#: includes/functions.php:59
+msgid "Afghanistan"
+msgstr ""
+
+#: includes/functions.php:60
+msgid "Albania"
+msgstr ""
+
+#: includes/functions.php:61
+msgid "Algeria"
+msgstr ""
+
+#: includes/functions.php:62
+msgid "American Samoa"
+msgstr ""
+
+#: includes/functions.php:63
+msgid "Andorra"
+msgstr ""
+
+#: includes/functions.php:64
+msgid "Angola"
+msgstr ""
+
+#: includes/functions.php:65
+msgid "Anguilla"
+msgstr ""
+
+#: includes/functions.php:66
+msgid "Antarctica"
+msgstr ""
+
+#: includes/functions.php:67
+msgid "Antigua and Barbuda"
+msgstr ""
+
+#: includes/functions.php:68
+msgid "Argentina"
+msgstr ""
+
+#: includes/functions.php:69
+msgid "Armenia"
+msgstr ""
+
+#: includes/functions.php:70
+msgid "Aruba"
+msgstr ""
+
+#: includes/functions.php:71
+msgid "Australia"
+msgstr ""
+
+#: includes/functions.php:72
+msgid "Austria"
+msgstr ""
+
+#: includes/functions.php:73
+msgid "Azerbaijan"
+msgstr ""
+
+#: includes/functions.php:74
+msgid "Bahamas"
+msgstr ""
+
+#: includes/functions.php:75
+msgid "Bahrain"
+msgstr ""
+
+#: includes/functions.php:76
+msgid "Bangladesh"
+msgstr ""
+
+#: includes/functions.php:77
+msgid "Barbados"
+msgstr ""
+
+#: includes/functions.php:78
+msgid "Belarus"
+msgstr ""
+
+#: includes/functions.php:79
+msgid "Belgium"
+msgstr ""
+
+#: includes/functions.php:80
+msgid "Belize"
+msgstr ""
+
+#: includes/functions.php:81
+msgid "Benin"
+msgstr ""
+
+#: includes/functions.php:82
+msgid "Bermuda"
+msgstr ""
+
+#: includes/functions.php:83
+msgid "Bhutan"
+msgstr ""
+
+#: includes/functions.php:84
+msgid "Bolivia"
+msgstr ""
+
+#: includes/functions.php:85
+msgid "Bosnia and Herzegovina"
+msgstr ""
+
+#: includes/functions.php:86
+msgid "Botswana"
+msgstr ""
+
+#: includes/functions.php:87
+msgid "Bouvet Island"
+msgstr ""
+
+#: includes/functions.php:88
+msgid "Brazil"
+msgstr ""
+
+#: includes/functions.php:89
+msgid "British Antarctic Territory"
+msgstr ""
+
+#: includes/functions.php:90
+msgid "British Indian Ocean Territory"
+msgstr ""
+
+#: includes/functions.php:91
+msgid "British Virgin Islands"
+msgstr ""
+
+#: includes/functions.php:92
+msgid "Brunei"
+msgstr ""
+
+#: includes/functions.php:93
+msgid "Bulgaria"
+msgstr ""
+
+#: includes/functions.php:94
+msgid "Burkina Faso"
+msgstr ""
+
+#: includes/functions.php:95
+msgid "Burundi"
+msgstr ""
+
+#: includes/functions.php:96
+msgid "Cambodia"
+msgstr ""
+
+#: includes/functions.php:97
+msgid "Cameroon"
+msgstr ""
+
+#: includes/functions.php:98
+msgid "Canada"
+msgstr ""
+
+#: includes/functions.php:99
+msgid "Cape Verde"
+msgstr ""
+
+#: includes/functions.php:100
+msgid "Cayman Islands"
+msgstr ""
+
+#: includes/functions.php:101
+msgid "Central African Republic"
+msgstr ""
+
+#: includes/functions.php:102
+msgid "Chad"
+msgstr ""
+
+#: includes/functions.php:103
+msgid "Chile"
+msgstr ""
+
+#: includes/functions.php:104
+msgid "China"
+msgstr ""
+
+#: includes/functions.php:105
+msgid "Christmas Island"
+msgstr ""
+
+#: includes/functions.php:106
+msgid "Cocos [Keeling] Islands"
+msgstr ""
+
+#: includes/functions.php:107
+msgid "Colombia"
+msgstr ""
+
+#: includes/functions.php:108
+msgid "Comoros"
+msgstr ""
+
+#: includes/functions.php:109
+msgid "Congo - Brazzaville"
+msgstr ""
+
+#: includes/functions.php:110
+msgid "Congo - Kinshasa"
+msgstr ""
+
+#: includes/functions.php:111
+msgid "Cook Islands"
+msgstr ""
+
+#: includes/functions.php:112
+msgid "Costa Rica"
+msgstr ""
+
+#: includes/functions.php:113
+msgid "Croatia"
+msgstr ""
+
+#: includes/functions.php:114
+msgid "Cuba"
+msgstr ""
+
+#: includes/functions.php:115
+msgid "Cyprus"
+msgstr ""
+
+#: includes/functions.php:116
+msgid "Czech Republic"
+msgstr ""
+
+#: includes/functions.php:117
+msgid "Côte d’Ivoire"
+msgstr ""
+
+#: includes/functions.php:118
+msgid "Denmark"
+msgstr ""
+
+#: includes/functions.php:119
+msgid "Djibouti"
+msgstr ""
+
+#: includes/functions.php:120
+msgid "Dominica"
+msgstr ""
+
+#: includes/functions.php:121
+msgid "Dominican Republic"
+msgstr ""
+
+#: includes/functions.php:122
+msgid "Ecuador"
+msgstr ""
+
+#: includes/functions.php:123
+msgid "Egypt"
+msgstr ""
+
+#: includes/functions.php:124
+msgid "El Salvador"
+msgstr ""
+
+#: includes/functions.php:125
+msgid "Equatorial Guinea"
+msgstr ""
+
+#: includes/functions.php:126
+msgid "Eritrea"
+msgstr ""
+
+#: includes/functions.php:127
+msgid "Estonia"
+msgstr ""
+
+#: includes/functions.php:128
+msgid "Ethiopia"
+msgstr ""
+
+#: includes/functions.php:129
+msgid "Falkland Islands"
+msgstr ""
+
+#: includes/functions.php:130
+msgid "Faroe Islands"
+msgstr ""
+
+#: includes/functions.php:131
+msgid "Fiji"
+msgstr ""
+
+#: includes/functions.php:132
+msgid "Finland"
+msgstr ""
+
+#: includes/functions.php:133
+msgid "France"
+msgstr ""
+
+#: includes/functions.php:134
+msgid "French Guiana"
+msgstr ""
+
+#: includes/functions.php:135
+msgid "French Polynesia"
+msgstr ""
+
+#: includes/functions.php:136
+msgid "French Southern Territories"
+msgstr ""
+
+#: includes/functions.php:137
+msgid "Gabon"
+msgstr ""
+
+#: includes/functions.php:138
+msgid "Gambia"
+msgstr ""
+
+#: includes/functions.php:139
+msgid "Georgia"
+msgstr ""
+
+#: includes/functions.php:140
+msgid "Germany"
+msgstr ""
+
+#: includes/functions.php:141
+msgid "Ghana"
+msgstr ""
+
+#: includes/functions.php:142
+msgid "Gibraltar"
+msgstr ""
+
+#: includes/functions.php:143
+msgid "Greece"
+msgstr ""
+
+#: includes/functions.php:144
+msgid "Greenland"
+msgstr ""
+
+#: includes/functions.php:145
+msgid "Grenada"
+msgstr ""
+
+#: includes/functions.php:146
+msgid "Guadeloupe"
+msgstr ""
+
+#: includes/functions.php:147
+msgid "Guam"
+msgstr ""
+
+#: includes/functions.php:148
+msgid "Guatemala"
+msgstr ""
+
+#: includes/functions.php:149
+msgid "Guernsey"
+msgstr ""
+
+#: includes/functions.php:150
+msgid "Guinea"
+msgstr ""
+
+#: includes/functions.php:151
+msgid "Guinea-Bissau"
+msgstr ""
+
+#: includes/functions.php:152
+msgid "Guyana"
+msgstr ""
+
+#: includes/functions.php:153
+msgid "Haiti"
+msgstr ""
+
+#: includes/functions.php:154
+msgid "Heard Island and McDonald Islands"
+msgstr ""
+
+#: includes/functions.php:155
+msgid "Honduras"
+msgstr ""
+
+#: includes/functions.php:156
+msgid "Hong Kong SAR China"
+msgstr ""
+
+#: includes/functions.php:157
+msgid "Hungary"
+msgstr ""
+
+#: includes/functions.php:158
+msgid "Iceland"
+msgstr ""
+
+#: includes/functions.php:159
+msgid "India"
+msgstr ""
+
+#: includes/functions.php:160
+msgid "Indonesia"
+msgstr ""
+
+#: includes/functions.php:161
+msgid "Iran"
+msgstr ""
+
+#: includes/functions.php:162
+msgid "Iraq"
+msgstr ""
+
+#: includes/functions.php:163
+msgid "Ireland"
+msgstr ""
+
+#: includes/functions.php:164
+msgid "Isle of Man"
+msgstr ""
+
+#: includes/functions.php:165
+msgid "Israel"
+msgstr ""
+
+#: includes/functions.php:166
+msgid "Italy"
+msgstr ""
+
+#: includes/functions.php:167
+msgid "Jamaica"
+msgstr ""
+
+#: includes/functions.php:168
+msgid "Japan"
+msgstr ""
+
+#: includes/functions.php:169
+msgid "Jersey"
+msgstr ""
+
+#: includes/functions.php:170
+msgid "Jordan"
+msgstr ""
+
+#: includes/functions.php:171
+msgid "Kazakhstan"
+msgstr ""
+
+#: includes/functions.php:172
+msgid "Kenya"
+msgstr ""
+
+#: includes/functions.php:173
+msgid "Kiribati"
+msgstr ""
+
+#: includes/functions.php:174
+msgid "Kuwait"
+msgstr ""
+
+#: includes/functions.php:175
+msgid "Kyrgyzstan"
+msgstr ""
+
+#: includes/functions.php:176
+msgid "Laos"
+msgstr ""
+
+#: includes/functions.php:177
+msgid "Latvia"
+msgstr ""
+
+#: includes/functions.php:178
+msgid "Lebanon"
+msgstr ""
+
+#: includes/functions.php:179
+msgid "Lesotho"
+msgstr ""
+
+#: includes/functions.php:180
+msgid "Liberia"
+msgstr ""
+
+#: includes/functions.php:181
+msgid "Libya"
+msgstr ""
+
+#: includes/functions.php:182
+msgid "Liechtenstein"
+msgstr ""
+
+#: includes/functions.php:183
+msgid "Lithuania"
+msgstr ""
+
+#: includes/functions.php:184
+msgid "Luxembourg"
+msgstr ""
+
+#: includes/functions.php:185
+msgid "Macau SAR China"
+msgstr ""
+
+#: includes/functions.php:186
+msgid "Macedonia"
+msgstr ""
+
+#: includes/functions.php:187
+msgid "Madagascar"
+msgstr ""
+
+#: includes/functions.php:188
+msgid "Malawi"
+msgstr ""
+
+#: includes/functions.php:189
+msgid "Malaysia"
+msgstr ""
+
+#: includes/functions.php:190
+msgid "Maldives"
+msgstr ""
+
+#: includes/functions.php:191
+msgid "Mali"
+msgstr ""
+
+#: includes/functions.php:192
+msgid "Malta"
+msgstr ""
+
+#: includes/functions.php:193
+msgid "Marshall Islands"
+msgstr ""
+
+#: includes/functions.php:194
+msgid "Martinique"
+msgstr ""
+
+#: includes/functions.php:195
+msgid "Mauritania"
+msgstr ""
+
+#: includes/functions.php:196
+msgid "Mauritius"
+msgstr ""
+
+#: includes/functions.php:197
+msgid "Mayotte"
+msgstr ""
+
+#: includes/functions.php:198
+msgid "Mexico"
+msgstr ""
+
+#: includes/functions.php:199
+msgid "Micronesia"
+msgstr ""
+
+#: includes/functions.php:200
+msgid "Moldova"
+msgstr ""
+
+#: includes/functions.php:201
+msgid "Monaco"
+msgstr ""
+
+#: includes/functions.php:202
+msgid "Mongolia"
+msgstr ""
+
+#: includes/functions.php:203
+msgid "Montenegro"
+msgstr ""
+
+#: includes/functions.php:204
+msgid "Montserrat"
+msgstr ""
+
+#: includes/functions.php:205
+msgid "Morocco"
+msgstr ""
+
+#: includes/functions.php:206
+msgid "Mozambique"
+msgstr ""
+
+#: includes/functions.php:207
+msgid "Myanmar [Burma]"
+msgstr ""
+
+#: includes/functions.php:208
+msgid "Namibia"
+msgstr ""
+
+#: includes/functions.php:209
+msgid "Nauru"
+msgstr ""
+
+#: includes/functions.php:210
+msgid "Nepal"
+msgstr ""
+
+#: includes/functions.php:211
+msgid "Netherlands"
+msgstr ""
+
+#: includes/functions.php:212
+msgid "New Caledonia"
+msgstr ""
+
+#: includes/functions.php:213
+msgid "New Zealand"
+msgstr ""
+
+#: includes/functions.php:214
+msgid "Nicaragua"
+msgstr ""
+
+#: includes/functions.php:215
+msgid "Niger"
+msgstr ""
+
+#: includes/functions.php:216
+msgid "Nigeria"
+msgstr ""
+
+#: includes/functions.php:217
+msgid "Niue"
+msgstr ""
+
+#: includes/functions.php:218
+msgid "Norfolk Island"
+msgstr ""
+
+#: includes/functions.php:219
+msgid "North Korea"
+msgstr ""
+
+#: includes/functions.php:220
+msgid "Northern Mariana Islands"
+msgstr ""
+
+#: includes/functions.php:221
+msgid "Norway"
+msgstr ""
+
+#: includes/functions.php:222
+msgid "Oman"
+msgstr ""
+
+#: includes/functions.php:223
+msgid "Pakistan"
+msgstr ""
+
+#: includes/functions.php:224
+msgid "Palau"
+msgstr ""
+
+#: includes/functions.php:225
+msgid "Palestinian Territories"
+msgstr ""
+
+#: includes/functions.php:226
+msgid "Panama"
+msgstr ""
+
+#: includes/functions.php:227
+msgid "Papua New Guinea"
+msgstr ""
+
+#: includes/functions.php:228
+msgid "Paraguay"
+msgstr ""
+
+#: includes/functions.php:229
+msgid "Peru"
+msgstr ""
+
+#: includes/functions.php:230
+msgid "Philippines"
+msgstr ""
+
+#: includes/functions.php:231
+msgid "Pitcairn Islands"
+msgstr ""
+
+#: includes/functions.php:232
+msgid "Poland"
+msgstr ""
+
+#: includes/functions.php:233
+msgid "Portugal"
+msgstr ""
+
+#: includes/functions.php:234
+msgid "Puerto Rico"
+msgstr ""
+
+#: includes/functions.php:235
+msgid "Qatar"
+msgstr ""
+
+#: includes/functions.php:236
+msgid "Romania"
+msgstr ""
+
+#: includes/functions.php:237
+msgid "Russia"
+msgstr ""
+
+#: includes/functions.php:238
+msgid "Rwanda"
+msgstr ""
+
+#: includes/functions.php:239
+msgid "Saint Barthélemy"
+msgstr ""
+
+#: includes/functions.php:240
+msgid "Saint Helena"
+msgstr ""
+
+#: includes/functions.php:241
+msgid "Saint Kitts and Nevis"
+msgstr ""
+
+#: includes/functions.php:242
+msgid "Saint Lucia"
+msgstr ""
+
+#: includes/functions.php:243
+msgid "Saint Martin"
+msgstr ""
+
+#: includes/functions.php:244
+msgid "Saint Pierre and Miquelon"
+msgstr ""
+
+#: includes/functions.php:245
+msgid "Saint Vincent and the Grenadines"
+msgstr ""
+
+#: includes/functions.php:246
+msgid "Samoa"
+msgstr ""
+
+#: includes/functions.php:247
+msgid "San Marino"
+msgstr ""
+
+#: includes/functions.php:248
+msgid "Saudi Arabia"
+msgstr ""
+
+#: includes/functions.php:249
+msgid "Senegal"
+msgstr ""
+
+#: includes/functions.php:250
+msgid "Serbia"
+msgstr ""
+
+#: includes/functions.php:251
+msgid "Seychelles"
+msgstr ""
+
+#: includes/functions.php:252
+msgid "Sierra Leone"
+msgstr ""
+
+#: includes/functions.php:253
+msgid "Singapore"
+msgstr ""
+
+#: includes/functions.php:254
+msgid "Slovakia"
+msgstr ""
+
+#: includes/functions.php:255
+msgid "Slovenia"
+msgstr ""
+
+#: includes/functions.php:256
+msgid "Solomon Islands"
+msgstr ""
+
+#: includes/functions.php:257
+msgid "Somalia"
+msgstr ""
+
+#: includes/functions.php:258
+msgid "South Africa"
+msgstr ""
+
+#: includes/functions.php:259
+msgid "South Georgia and the South Sandwich Islands"
+msgstr ""
+
+#: includes/functions.php:260
+msgid "South Korea"
+msgstr ""
+
+#: includes/functions.php:261
+msgid "Spain"
+msgstr ""
+
+#: includes/functions.php:262
+msgid "Sri Lanka"
+msgstr ""
+
+#: includes/functions.php:263
+msgid "Sudan"
+msgstr ""
+
+#: includes/functions.php:264
+msgid "Suriname"
+msgstr ""
+
+#: includes/functions.php:265
+msgid "Svalbard and Jan Mayen"
+msgstr ""
+
+#: includes/functions.php:266
+msgid "Swaziland"
+msgstr ""
+
+#: includes/functions.php:267
+msgid "Sweden"
+msgstr ""
+
+#: includes/functions.php:268
+msgid "Switzerland"
+msgstr ""
+
+#: includes/functions.php:269
+msgid "Syria"
+msgstr ""
+
+#: includes/functions.php:270
+msgid "São Tomé and Príncipe"
+msgstr ""
+
+#: includes/functions.php:271
+msgid "Taiwan"
+msgstr ""
+
+#: includes/functions.php:272
+msgid "Tajikistan"
+msgstr ""
+
+#: includes/functions.php:273
+msgid "Tanzania"
+msgstr ""
+
+#: includes/functions.php:274
+msgid "Thailand"
+msgstr ""
+
+#: includes/functions.php:275
+msgid "Timor-Leste"
+msgstr ""
+
+#: includes/functions.php:276
+msgid "Togo"
+msgstr ""
+
+#: includes/functions.php:277
+msgid "Tokelau"
+msgstr ""
+
+#: includes/functions.php:278
+msgid "Tonga"
+msgstr ""
+
+#: includes/functions.php:279
+msgid "Trinidad and Tobago"
+msgstr ""
+
+#: includes/functions.php:280
+msgid "Tunisia"
+msgstr ""
+
+#: includes/functions.php:281
+msgid "Turkey"
+msgstr ""
+
+#: includes/functions.php:282
+msgid "Turkmenistan"
+msgstr ""
+
+#: includes/functions.php:283
+msgid "Turks and Caicos Islands"
+msgstr ""
+
+#: includes/functions.php:284
+msgid "Tuvalu"
+msgstr ""
+
+#: includes/functions.php:285
+msgid "U.S. Minor Outlying Islands"
+msgstr ""
+
+#: includes/functions.php:286
+msgid "U.S. Virgin Islands"
+msgstr ""
+
+#: includes/functions.php:287
+msgid "Uganda"
+msgstr ""
+
+#: includes/functions.php:288
+msgid "Ukraine"
+msgstr ""
+
+#: includes/functions.php:289
+msgid "United Arab Emirates"
+msgstr ""
+
+#: includes/functions.php:290
+msgid "United Kingdom"
+msgstr ""
+
+#: includes/functions.php:291
+msgid "United States"
+msgstr ""
+
+#: includes/functions.php:292
+msgid "Uruguay"
+msgstr ""
+
+#: includes/functions.php:293
+msgid "Uzbekistan"
+msgstr ""
+
+#: includes/functions.php:294
+msgid "Vanuatu"
+msgstr ""
+
+#: includes/functions.php:295
+msgid "Vatican City"
+msgstr ""
+
+#: includes/functions.php:296
+msgid "Venezuela"
+msgstr ""
+
+#: includes/functions.php:297
+msgid "Vietnam"
+msgstr ""
+
+#: includes/functions.php:298
+msgid "Wallis and Futuna"
+msgstr ""
+
+#: includes/functions.php:299
+msgid "Western Sahara"
+msgstr ""
+
+#: includes/functions.php:300
+msgid "Yemen"
+msgstr ""
+
+#: includes/functions.php:301
+msgid "Zambia"
+msgstr ""
+
+#: includes/functions.php:302
+msgid "Zimbabwe"
+msgstr ""
+
+#: includes/functions.php:303
+msgid "Åland Islands"
+msgstr ""
+
+#: includes/Iban.php:45
+msgid "The requested country is not supported!"
+msgstr ""
+
+#: includes/Iban.php:55
+msgid "The length of the given Iban is not valid!"
+msgstr ""
+
+#: includes/Iban.php:60
+msgid "The format of the given Iban is not valid!"
+msgstr ""
+
+#: includes/Iban.php:65
+msgid "The checksum of the given Iban is not valid!"
+msgstr ""
+
+#: includes/Main.php:103
+msgid "Settings"
+msgstr ""
+
+#: includes/Main.php:105
+msgid "Support"
+msgstr ""
+
+#: includes/panels/class-telegram-panel.php:38
+msgid "Send this form's submissions as a message to a Telegram chat or channel, via a bot."
+msgstr ""
+
+#: includes/panels/class-telegram-panel.php:53
+msgid "Enable Telegram notifications"
+msgstr ""
+
+#: includes/panels/class-telegram-panel.php:69
+msgid "Bot Token"
+msgstr ""
+
+#: includes/panels/class-telegram-panel.php:75
+msgid "Get a bot token from @BotFather on Telegram."
+msgstr ""
+
+#: includes/panels/class-telegram-panel.php:84
+msgid "Channel ID"
+msgstr ""
+
+#: includes/panels/class-telegram-panel.php:89
+msgid "The chat/channel that will receive submissions. Use a negative number for a channel or group."
+msgstr ""
+
+#: includes/panels/class-telegram-panel.php:98
+msgid "Custom Message (optional)"
+msgstr ""
+
+#: includes/panels/class-telegram-panel.php:101
+msgid "E.g., New form submission received!"
+msgstr ""
+
+#: includes/panels/class-telegram-panel.php:110
+msgid "Send Test Message"
+msgstr ""
+
+#: includes/panels/class-webhooks-panel.php:57
+msgid "Add New Webhook"
+msgstr ""
+
+#: includes/panels/class-webhooks-panel.php:62
+msgid "Send this form's submissions to one or more external URLs. Each connection is sent the submitted field data as soon as the form is submitted."
+msgstr ""
+
+#: includes/panels/class-webhooks-panel.php:98
+#: assets/js/builder.js:1
+msgid "You haven't added any webhooks yet."
+msgstr ""
+
+#: includes/panels/class-webhooks-panel.php:114
+msgid "Webhook"
+msgstr ""
+
+#: includes/panels/class-webhooks-panel.php:155
+msgid "Edit Name"
+msgstr ""
+
+#: includes/panels/class-webhooks-panel.php:161
+msgid "Duplicate"
+msgstr ""
+
+#: includes/panels/class-webhooks-panel.php:165
+#: assets/js/entries.js:418
+#: assets/js/entries.js:439
+msgid "Delete"
+msgstr ""
+
+#: includes/panels/class-webhooks-panel.php:185
+msgid "Enable this webhook"
+msgstr ""
+
+#: includes/panels/class-webhooks-panel.php:203
+msgid "Request URL"
+msgstr ""
+
+#: includes/panels/class-webhooks-panel.php:218
+msgid "Request Method"
+msgstr ""
+
+#: includes/panels/class-webhooks-panel.php:236
+msgid "Request Format"
+msgstr ""
+
+#: includes/panels/class-webhooks-panel.php:242
+msgid "JSON"
+msgstr ""
+
+#: includes/panels/class-webhooks-panel.php:243
+msgid "Form-encoded"
+msgstr ""
+
+#: includes/panels/class-webhooks-panel.php:251
+msgid "Send Test Request"
+msgstr ""
+
+#: assets/js/builder.js:1
+#: assets/js/dashboard.js:22
+msgid "Upgrade to Pro"
+msgstr ""
+
+#: assets/js/builder.js:1
+#: assets/js/dashboard.js:22
+msgid "Unlock PRO Features"
+msgstr ""
+
+#: assets/js/builder.js:1
+#: assets/js/dashboard.js:22
+msgid "Special"
+msgstr ""
+
+#: assets/js/builder.js:1
+#: assets/js/dashboard.js:22
+msgid "30% OFF"
+msgstr ""
+
+#: assets/js/builder.js:1
+#: assets/js/dashboard.js:22
+msgid "DAYS"
+msgstr ""
+
+#: assets/js/builder.js:1
+#: assets/js/dashboard.js:22
+msgid "HOURS"
+msgstr ""
+
+#: assets/js/builder.js:1
+#: assets/js/dashboard.js:22
+msgid "MINUTES"
+msgstr ""
+
+#: assets/js/builder.js:1
+#: assets/js/dashboard.js:22
+msgid "SECONDS"
+msgstr ""
+
+#: assets/js/builder.js:1
+#: assets/js/dashboard.js:22
+msgid "Claim Discount"
+msgstr ""
+
+#: assets/js/builder.js:1
+msgid "Sending…"
+msgstr ""
+
+#: assets/js/builder.js:1
+msgid "Request failed."
+msgstr ""
+
+#: assets/js/builder.js:1
+#: assets/js/dashboard.js:22
+msgid "Upgrade to PRO to use this feature."
+msgstr ""
+
+#: assets/js/builder.js:1
+msgid "Upgrade to pro use this feature."
+msgstr ""
+
+#: assets/js/dashboard.js:15
+msgid "Adds a text field for entering addresses while submitting the form."
+msgstr ""
+
+#: assets/js/dashboard.js:15
+msgid "Integrates a simple captcha field to prevent spam during form submission."
+msgstr ""
+
+#: assets/js/dashboard.js:15
+msgid "Retrieves and displays dynamic data from the website in forms (useful for hidden fields)"
+msgstr ""
+
+#: assets/js/dashboard.js:15
+msgid "Provides a dropdown field listing countries for easy selection."
+msgstr ""
+
+#: assets/js/dashboard.js:15
+msgid "Phone"
+msgstr ""
+
+#: assets/js/dashboard.js:15
+msgid "Creates a field specifically for phone number entries."
+msgstr ""
+
+#: assets/js/dashboard.js:15
+msgid "Prevents users from entering dates in the future."
+msgstr ""
+
+#: assets/js/dashboard.js:15
+msgid "Allows users to input both date and time in a single field."
+msgstr ""
+
+#: assets/js/dashboard.js:15
+msgid "Incorporates a field for users to leave a star rating."
+msgstr ""
+
+#: assets/js/dashboard.js:15
+msgid "Creates a field for users to input International Bank Account Numbers."
+msgstr ""
+
+#: assets/js/dashboard.js:15
+msgid "Website URL"
+msgstr ""
+
+#: assets/js/dashboard.js:15
+msgid "Adds a field for collecting a validated website or URL address."
+msgstr ""
+
+#: assets/js/dashboard.js:15
+msgid "Implements a hidden field to help detect and block spam bots."
+msgstr ""
+
+#: assets/js/dashboard.js:15
+msgid "Adds an invisible field to carry a static or dynamic value along with the form submission."
+msgstr ""
+
+#: assets/js/dashboard.js:15
+msgid "Inserts a visual divider in the form to separate sections."
+msgstr ""
+
+#: assets/js/dashboard.js:15
+#: assets/js/entries.js:439
+msgid "Database Entries"
+msgstr ""
+
+#: assets/js/dashboard.js:15
+msgid "Captures and stores form submissions, with easy data access in the WordPress admin area."
+msgstr ""
+
+#: assets/js/dashboard.js:15
+msgid "Send form submissions to any third-party URL — configure one or more connections per form in the form builder."
+msgstr ""
+
+#: assets/js/dashboard.js:15
+msgid "Send form submissions as a message to a Telegram chat or channel via a bot — configure per form in the form builder."
+msgstr ""
+
+#: assets/js/dashboard.js:22
+msgid "%s is available only in the PRO version"
+msgstr ""
+
+#: assets/js/dashboard.js:22
+#: assets/js/entries.js:418
+msgid "All"
+msgstr ""
+
+#: assets/js/dashboard.js:22
+#: assets/js/dashboard.js:29
+msgid "Free"
+msgstr ""
+
+#: assets/js/dashboard.js:22
+msgid "Pro"
+msgstr ""
+
+#: assets/js/dashboard.js:22
+msgid "All Types"
+msgstr ""
+
+#: assets/js/dashboard.js:22
+msgid "Fields"
+msgstr ""
+
+#: assets/js/dashboard.js:22
+msgid "Features"
+msgstr ""
+
+#: assets/js/dashboard.js:22
+msgid "Integrations"
+msgstr ""
+
+#: assets/js/dashboard.js:22
+msgid "Field"
+msgstr ""
+
+#: assets/js/dashboard.js:22
+msgid "Feature"
+msgstr ""
+
+#: assets/js/dashboard.js:22
+msgid "Integration"
+msgstr ""
+
+#: assets/js/dashboard.js:22
+#: assets/js/dashboard.js:29
+msgid "Active"
+msgstr ""
+
+#: assets/js/dashboard.js:22
+msgid "Inactive"
+msgstr ""
+
+#: assets/js/dashboard.js:22
+msgid "All Addons"
+msgstr ""
+
+#: assets/js/dashboard.js:22
+msgid "Enable the fields, features and integrations you would like to use"
+msgstr ""
+
+#: assets/js/dashboard.js:22
+msgid "Search addons"
+msgstr ""
+
+#: assets/js/dashboard.js:22
+msgid "Enable All"
+msgstr ""
+
+#: assets/js/dashboard.js:22
+msgid "Disable All"
+msgstr ""
+
+#: assets/js/dashboard.js:22
+msgid "Coming Soon"
+msgstr ""
+
+#: assets/js/dashboard.js:22
+msgid "Doc"
+msgstr ""
+
+#: assets/js/dashboard.js:22
+msgid "Video"
+msgstr ""
+
+#: assets/js/dashboard.js:22
+msgid "No addons found. Try adjusting your search or filters."
+msgstr ""
+
+#: assets/js/dashboard.js:22
+msgid "Initial Release"
+msgstr ""
+
+#: assets/js/dashboard.js:22
+msgid "Manage Addons"
+msgstr ""
+
+#: assets/js/dashboard.js:22
+msgid "Manage useful fields, features, and integrations from one place."
+msgstr ""
+
+#: assets/js/dashboard.js:22
+msgid "Open Addons"
+msgstr ""
+
+#: assets/js/dashboard.js:22
+msgid "Get Help"
+msgstr ""
+
+#: assets/js/dashboard.js:22
+msgid "Need a hand? Get dedicated support from our team whenever you need it."
+msgstr ""
+
+#: assets/js/dashboard.js:22
+msgid "Open Help"
+msgstr ""
+
+#: assets/js/dashboard.js:22
+msgid "Supercharge WPForms with 16+ smart fields, features, and powerful integrations. Designed to help you build better forms, collect more useful data, and automate what happens after every submission."
+msgstr ""
+
+#: assets/js/dashboard.js:22
+#: assets/js/dashboard.js:29
+msgid "Explore Addons"
+msgstr ""
+
+#: assets/js/dashboard.js:22
+msgid "Formrio Addons for WPForms - Video Overview"
+msgstr ""
+
+#: assets/js/dashboard.js:22
+msgid "Quick Actions"
+msgstr ""
+
+#: assets/js/dashboard.js:22
+msgid "What’s New"
+msgstr ""
+
+#: assets/js/dashboard.js:22
+msgid "See full changelog"
+msgstr ""
+
+#: assets/js/dashboard.js:22
+msgid "Popular Addons"
+msgstr ""
+
+#: assets/js/dashboard.js:22
+msgid "A few highlights from the toolkit — explore the full catalog on the Addons tab."
+msgstr ""
+
+#: assets/js/dashboard.js:22
+msgid "View all %d addons"
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Get Started Quickly"
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Enable the fields and features you need — no configuration required to begin."
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Need a Custom Solution?"
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "We offer tailored plugin solutions based on your specific needs."
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Request Customization"
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Need a Hand?"
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Our dedicated support team provides fast, friendly and top-notch help."
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Get Support"
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Updated"
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Documentation"
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Step-by-step guides to help you use Formrio Addons for WPForms."
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Read More"
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Email Support"
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Have questions? Get expert help via email."
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Contact Us"
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Live Demo"
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Try all PRO features on a ready-made demo site."
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Try Demo"
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "I have a pre-sale question. How can I get support?"
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "For any pre-sale inquiries, please contact us directly by submitting a form here: %s"
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "I have purchased a plan, but it still shows the free plan. What should I do?"
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "After purchasing the PRO plugin, download and install it on your website. Deactivate the Free plugin first (your data will remain intact). Once the PRO plugin is installed, activate your license key. For details on where to find the download link and license key, refer to the related FAQ."
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Where can I find the PRO download link and license key?"
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "After purchase, you should receive a confirmation email containing the PRO download link and license key. If you did not receive it due to email delivery issues, you can access your PRO download and license key from the %s."
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Can I use the same license key on my production, staging, and development sites?"
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "If you’re using a staging or localhost site alongside your live site, you may use the same license key for all, provided the domain clearly identifies as a dev or staging environment."
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Whitelisted TLDs considered as dev or staging:"
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Whitelisted subdomains considered as dev or staging:"
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Domains using localhost (any port) are also treated as localhost domains."
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "If your dev site’s domain does not match these, you can deactivate the license from the Account page in your WP Admin dashboard, and then reuse it on your staging or dev site."
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Can I try a live demo version of the plugin?"
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Yes! You can try the ready-made live demo of the PRO plugin to explore all features on both Front-End and Back-End. %s"
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Is a trial version of the PRO plugin available?"
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Yes, we offer a 3-day trial period for the PRO plugin, allowing you to test its full capabilities on your website before purchase. No payment method is required. Get your trial here: %s"
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Why should I use the Formrio Addons for WPForms plugin?"
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Formrio Addons for WPForms extends the standard plugin by adding advanced features like new field types, integrations, and conditional logic to enhance your form-building experience."
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Do I need coding skills to use Formrio Addons for WPForms?"
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "No coding knowledge is required. A basic understanding of WordPress and form creation is enough to use all the features effectively."
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Will Formrio Addons for WPForms affect my website’s performance?"
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "No, the plugin is lightweight and optimized for performance, so it should not noticeably slow down your website when configured properly."
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Can I add a Google Drive uploader to my forms?"
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Yes, the plugin lets you integrate a drag-and-drop Google Drive uploader, enabling users to upload files directly to your connected Google Drive."
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Is it possible to create multi-column forms?"
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Yes, you can design multi-column forms to organize fields neatly and improve the visual layout."
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Does the plugin support conditional logic?"
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Yes, you can show or hide fields, sections, or entire forms based on user input, making your forms more interactive and dynamic."
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Can form submissions be stored and viewed in the database?"
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Yes, submission data is stored in your WordPress database and can be managed directly from the admin panel."
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Can I redirect users after form submission?"
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Yes, you can configure redirections to any page or URL after users submit a form."
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Does it integrate with email marketing services?"
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Yes, you can connect your forms with popular email marketing services like MailChimp to automatically add subscribers."
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Can I customize the style of my forms?"
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Yes, the “Form Styler” feature lets you easily customize the appearance of your forms."
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Help & Support"
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Find answers to your questions or get in touch with our support team."
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Quick Help"
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "FAQ"
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Find quick answers to common queries in our FAQ section"
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Video Tutorials"
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Watch our detailed video tutorials to easily master the plugin—from setup to advanced features."
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "What’s New in the Latest Updates"
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Explore the Latest Change Logs for Fresh Insights."
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "New Features"
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Fixes"
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Enhancements"
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Home"
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Addons"
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Changelog"
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Help"
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "Settings saved successfully."
+msgstr ""
+
+#: assets/js/dashboard.js:29
+msgid "An error occurred while saving the settings."
+msgstr ""
+
+#: assets/js/entries.js:397
+msgid "Select form"
+msgstr ""
+
+#: assets/js/entries.js:397
+msgid "(no title)"
+msgstr ""
+
+#: assets/js/entries.js:397
+msgid "%d unread"
+msgstr ""
+
+#: assets/js/entries.js:418
+msgid "Search entries"
+msgstr ""
+
+#: assets/js/entries.js:418
+msgid "Date Range"
+msgstr ""
+
+#: assets/js/entries.js:418
+msgid "Clear date filter"
+msgstr ""
+
+#: assets/js/entries.js:418
+msgid "Apply"
+msgstr ""
+
+#: assets/js/entries.js:418
+msgid "%d selected"
+msgstr ""
+
+#: assets/js/entries.js:418
+msgid "Mark Read"
+msgstr ""
+
+#: assets/js/entries.js:418
+msgid "Mark Unread"
+msgstr ""
+
+#: assets/js/entries.js:418
+msgid "Export CSV"
+msgstr ""
+
+#: assets/js/entries.js:439
+msgid "Submissions"
+msgstr ""
+
+#: assets/js/entries.js:439
+msgid "Submissions (Last 30 Days)"
+msgstr ""
+
+#: assets/js/entries.js:439
+msgid "%d total"
+msgstr ""
+
+#: assets/js/entries.js:439
+msgid "View details"
+msgstr ""
+
+#: assets/js/entries.js:439
+msgid "Delete entry"
+msgstr ""
+
+#: assets/js/entries.js:439
+msgid "No matching entries"
+msgstr ""
+
+#: assets/js/entries.js:439
+msgid "No submissions yet"
+msgstr ""
+
+#: assets/js/entries.js:439
+msgid "Try adjusting or clearing your search and filters."
+msgstr ""
+
+#: assets/js/entries.js:439
+msgid "Submissions to this form will appear here as soon as someone fills it out."
+msgstr ""
+
+#: assets/js/entries.js:439
+msgid "Clear Filters"
+msgstr ""
+
+#: assets/js/entries.js:439
+msgid "Download File"
+msgstr ""
+
+#: assets/js/entries.js:439
+msgid "Entry Details"
+msgstr ""
+
+#: assets/js/entries.js:439
+msgid "No field data available for this entry."
+msgstr ""
+
+#: assets/js/entries.js:439
+msgid "Delete Entry"
+msgstr ""
+
+#: assets/js/entries.js:439
+msgid "Updated successfully."
+msgstr ""
+
+#: assets/js/entries.js:439
+msgid "Are you sure?"
+msgstr ""
+
+#: assets/js/entries.js:439
+msgid "This will permanently delete %d entries."
+msgstr ""
+
+#: assets/js/entries.js:439
+msgid "Deleted successfully."
+msgstr ""
+
+#: assets/js/entries.js:439
+msgid "Browse, search and export your form submissions."
+msgstr ""
+
+#: assets/js/entries.js:439
+msgid "To view data, please select a form"
+msgstr ""
+
+#: assets/js/entries.js:439
+msgid "Once selected, the data will be displayed on the screen. The data can be filtered according to the desired parameters. The data can also be exported into a spreadsheet for further analysis."
+msgstr ""
+
+#: assets/js/frontend.js:1
+msgid "Very Bad! 😞"
+msgstr ""
+
+#: assets/js/frontend.js:1
+msgid "Bad! 😟"
+msgstr ""
+
+#: assets/js/frontend.js:1
+msgid "Okay 😐"
+msgstr ""
+
+#: assets/js/frontend.js:1
+msgid "Good! 🙂"
+msgstr ""
+
+#: assets/js/frontend.js:1
+msgid "Excellent! 😁"
+msgstr ""
+
+#: assets/js/frontend.js:1
+msgid "Please provide a rating."
+msgstr ""

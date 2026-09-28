@@ -1,0 +1,18 @@
+/**
+ * Release history — shared by the Changelog tab (full list) and the
+ * Home tab "What's New" teaser (latest entry only).
+ * Newest release first.
+ */
+export default function getChangelog() {
+    return [
+        {
+            version: 'v1.0.0',
+            date: '27-09-26',
+            new: [
+                wp.i18n.__('Initial Release', 'formrio-addons-for-wpforms'),
+            ],
+            fix: [],
+            enhancement: []
+        },
+    ];
+}
