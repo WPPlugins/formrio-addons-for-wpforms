@@ -38,7 +38,7 @@ export default function Help() {
             title: wp.i18n.__('Documentation', 'formrio-addons-for-wpforms'),
             description: wp.i18n.__('Step-by-step guides to help you use Formrio Addons for WPForms.', 'formrio-addons-for-wpforms'),
             linkLabel: wp.i18n.__('Read More', 'formrio-addons-for-wpforms'),
-            link: 'https://wpformrio.com/docs-category/smart-addons-for-wpforms',
+            link: 'https://wpformrio.com/docs/',
         },
         {
             key: 'email-support',

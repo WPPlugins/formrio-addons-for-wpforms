@@ -353,19 +353,14 @@ function fawpf_get_settings($key = null, $default = null)
 			'phone',
 			'range-slider',
 			'star-rating',
+			'yes-no',
 			'section-divider',
 			'dynamic-text',
 			'date-time',
 			'website-url',
 			'hidden-field',
-			'form-styler',
-			'form-template',
 			'preview',
 			'entries',
-			'redirection',
-			'conditional',
-			'submission-id',
-			'form-generator',
 		);
 	}
 

@@ -2,14 +2,14 @@
 # This file is distributed under the GPLv2.
 msgid ""
 msgstr ""
-"Project-Id-Version: Formrio Addons for WPForms 1.0.0\n"
+"Project-Id-Version: Formrio Addons for WPForms 1.0.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/formrio-addons-for-wpforms\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-09-27T15:58:03+00:00\n"
+"POT-Creation-Date: 2026-10-17T17:02:24+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.11.0\n"
 "X-Domain: formrio-addons-for-wpforms\n"
@@ -18,8 +18,8 @@ msgstr ""
 #: formrio-addons-for-wpforms.php
 #: includes/Admin.php:57
 #: includes/Main.php:118
-#: assets/js/dashboard.js:22
-#: assets/js/dashboard.js:29
+#: assets/js/dashboard.js:2483
+#: assets/js/dashboard.js:3203
 msgid "Formrio Addons for WPForms"
 msgstr ""
 
@@ -44,7 +44,7 @@ msgid "https://profiles.wordpress.org/ataurwp/"
 msgstr ""
 
 #: includes/addons/address.php:22
-#: assets/js/dashboard.js:15
+#: assets/js/dashboard.js:3465
 msgid "Address"
 msgstr ""
 
@@ -127,7 +127,7 @@ msgid "Please complete the required address fields."
 msgstr ""
 
 #: includes/addons/country-list.php:22
-#: assets/js/dashboard.js:15
+#: assets/js/dashboard.js:3486
 msgid "Country List"
 msgstr ""
 
@@ -154,7 +154,7 @@ msgid "Choose default country"
 msgstr ""
 
 #: includes/addons/date-time.php:21
-#: assets/js/dashboard.js:15
+#: assets/js/dashboard.js:3507
 msgid "Date Time"
 msgstr ""
 
@@ -171,7 +171,7 @@ msgid "Please enter a valid date/time format."
 msgstr ""
 
 #: includes/addons/dynamic-text.php:24
-#: assets/js/dashboard.js:15
+#: assets/js/dashboard.js:3479
 msgid "Dynamic Text"
 msgstr ""
 
@@ -217,7 +217,7 @@ msgstr ""
 
 #: includes/addons/dynamic-text.php:96
 #: includes/Entries.php:613
-#: assets/js/entries.js:439
+#: assets/js/entries.js:46531
 msgid "Date"
 msgstr ""
 
@@ -357,7 +357,7 @@ msgid "Choose the dynamic key"
 msgstr ""
 
 #: includes/addons/hidden-field.php:22
-#: assets/js/dashboard.js:15
+#: assets/js/dashboard.js:3550
 msgid "Hidden Field"
 msgstr ""
 
@@ -370,7 +370,7 @@ msgid "Hidden field (not visible to users)"
 msgstr ""
 
 #: includes/addons/honeypot.php:22
-#: assets/js/dashboard.js:15
+#: assets/js/dashboard.js:3542
 msgid "Honeypot"
 msgstr ""
 
@@ -383,7 +383,7 @@ msgid "Spam detected."
 msgstr ""
 
 #: includes/addons/iban.php:22
-#: assets/js/dashboard.js:15
+#: assets/js/dashboard.js:3528
 msgid "IBAN"
 msgstr ""
 
@@ -441,7 +441,7 @@ msgid "Please enter a valid phone number."
 msgstr ""
 
 #: includes/addons/restrict-date.php:22
-#: assets/js/dashboard.js:15
+#: assets/js/dashboard.js:3500
 msgid "Restrict Date"
 msgstr ""
 
@@ -499,6 +499,7 @@ msgstr ""
 
 #: includes/addons/restrict-date.php:143
 #: includes/addons/restrict-date.php:276
+#: includes/addons/yes-no.php:181
 msgid "None"
 msgstr ""
 
@@ -627,7 +628,7 @@ msgid "Select days for the restrict date field"
 msgstr ""
 
 #: includes/addons/section-divider.php:22
-#: assets/js/dashboard.js:15
+#: assets/js/dashboard.js:3558
 msgid "Section Divider"
 msgstr ""
 
@@ -637,7 +638,7 @@ msgid "lorem ipsum dolor sit amet."
 msgstr ""
 
 #: includes/addons/simple-captcha.php:22
-#: assets/js/dashboard.js:15
+#: assets/js/dashboard.js:3472
 msgid "Simple Captcha"
 msgstr ""
 
@@ -666,7 +667,7 @@ msgid "Please answer the question correctly."
 msgstr ""
 
 #: includes/addons/star-rating.php:26
-#: assets/js/dashboard.js:15
+#: assets/js/dashboard.js:3514
 msgid "Star Rating"
 msgstr ""
 
@@ -784,7 +785,7 @@ msgstr ""
 
 #: includes/addons/telegram.php:85
 #: includes/panels/class-telegram-panel.php:34
-#: assets/js/dashboard.js:15
+#: assets/js/dashboard.js:3584
 msgid "Telegram"
 msgstr ""
 
@@ -830,7 +831,7 @@ msgid "You do not have permission to do this."
 msgstr ""
 
 #: includes/addons/telegram.php:326
-#: assets/js/builder.js:1
+#: assets/js/builder.js:183
 msgid "Please enter both a Bot Token and a Channel ID first."
 msgstr ""
 
@@ -859,7 +860,7 @@ msgstr ""
 
 #: includes/addons/webhooks.php:81
 #: includes/panels/class-webhooks-panel.php:48
-#: assets/js/dashboard.js:15
+#: assets/js/dashboard.js:3577
 msgid "Webhooks"
 msgstr ""
 
@@ -880,7 +881,7 @@ msgid "Invalid webhook URL."
 msgstr ""
 
 #: includes/addons/webhooks.php:376
-#: assets/js/builder.js:1
+#: assets/js/builder.js:287
 msgid "Please enter a URL first."
 msgstr ""
 
@@ -903,6 +904,81 @@ msgstr ""
 
 #: includes/addons/website-url.php:134
 msgid "Please enter a valid website URL."
+msgstr ""
+
+#: includes/addons/yes-no.php:25
+#: assets/js/dashboard.js:3521
+msgid "Yes/No Field"
+msgstr ""
+
+#: includes/addons/yes-no.php:34
+msgid "Do you agree?"
+msgstr ""
+
+#: includes/addons/yes-no.php:35
+#: includes/addons/yes-no.php:98
+#: includes/addons/yes-no.php:162
+#: includes/addons/yes-no.php:182
+#: includes/addons/yes-no.php:326
+#: includes/addons/yes-no.php:512
+msgid "Yes"
+msgstr ""
+
+#: includes/addons/yes-no.php:36
+#: includes/addons/yes-no.php:99
+#: includes/addons/yes-no.php:171
+#: includes/addons/yes-no.php:183
+#: includes/addons/yes-no.php:327
+#: includes/addons/yes-no.php:513
+msgid "No"
+msgstr ""
+
+#: includes/addons/yes-no.php:161
+msgid "Yes Button Text"
+msgstr ""
+
+#: includes/addons/yes-no.php:163
+msgid "Text shown on the \"Yes\" button."
+msgstr ""
+
+#: includes/addons/yes-no.php:170
+msgid "No Button Text"
+msgstr ""
+
+#: includes/addons/yes-no.php:172
+msgid "Text shown on the \"No\" button."
+msgstr ""
+
+#: includes/addons/yes-no.php:179
+msgid "Default Selection"
+msgstr ""
+
+#: includes/addons/yes-no.php:192
+msgid "Layout"
+msgstr ""
+
+#: includes/addons/yes-no.php:194
+msgid "Horizontal"
+msgstr ""
+
+#: includes/addons/yes-no.php:195
+msgid "Vertical"
+msgstr ""
+
+#: includes/addons/yes-no.php:204
+msgid "Button Style"
+msgstr ""
+
+#: includes/addons/yes-no.php:206
+msgid "Solid"
+msgstr ""
+
+#: includes/addons/yes-no.php:207
+msgid "Outline"
+msgstr ""
+
+#: includes/addons/yes-no.php:462
+msgid "Please select a valid option."
 msgstr ""
 
 #: includes/Admin.php:60
@@ -940,7 +1016,7 @@ msgstr ""
 
 #: includes/Entries.php:132
 #: includes/Entries.php:135
-#: assets/js/entries.js:439
+#: assets/js/entries.js:46290
 msgid "Entries"
 msgstr ""
 
@@ -974,19 +1050,19 @@ msgid "Please select a form to export."
 msgstr ""
 
 #: includes/Entries.php:613
-#: assets/js/entries.js:439
+#: assets/js/entries.js:46514
 msgid "Status"
 msgstr ""
 
 #: includes/Entries.php:624
-#: assets/js/entries.js:418
-#: assets/js/entries.js:439
+#: assets/js/entries.js:46519
+#: assets/js/entries.js:46873
 msgid "Read"
 msgstr ""
 
 #: includes/Entries.php:624
-#: assets/js/entries.js:418
-#: assets/js/entries.js:439
+#: assets/js/entries.js:46519
+#: assets/js/entries.js:46870
 msgid "Unread"
 msgstr ""
 
@@ -2039,7 +2115,7 @@ msgid "Send this form's submissions to one or more external URLs. Each connectio
 msgstr ""
 
 #: includes/panels/class-webhooks-panel.php:98
-#: assets/js/builder.js:1
+#: assets/js/builder.js:323
 msgid "You haven't added any webhooks yet."
 msgstr ""
 
@@ -2056,8 +2132,8 @@ msgid "Duplicate"
 msgstr ""
 
 #: includes/panels/class-webhooks-panel.php:165
-#: assets/js/entries.js:418
-#: assets/js/entries.js:439
+#: assets/js/entries.js:46234
+#: assets/js/entries.js:46964
 msgid "Delete"
 msgstr ""
 
@@ -2089,737 +2165,859 @@ msgstr ""
 msgid "Send Test Request"
 msgstr ""
 
-#: assets/js/builder.js:1
-#: assets/js/dashboard.js:22
+#: assets/js/builder.js:101
+#: assets/js/dashboard.js:2837
+#: assets/js/dashboard.js:3841
 msgid "Upgrade to Pro"
 msgstr ""
 
-#: assets/js/builder.js:1
-#: assets/js/dashboard.js:22
+#: assets/js/builder.js:102
+#: assets/js/dashboard.js:3842
 msgid "Unlock PRO Features"
 msgstr ""
 
-#: assets/js/builder.js:1
-#: assets/js/dashboard.js:22
+#: assets/js/builder.js:106
+#: assets/js/dashboard.js:3846
 msgid "Special"
 msgstr ""
 
-#: assets/js/builder.js:1
-#: assets/js/dashboard.js:22
+#: assets/js/builder.js:108
+#: assets/js/dashboard.js:3848
 msgid "30% OFF"
 msgstr ""
 
-#: assets/js/builder.js:1
-#: assets/js/dashboard.js:22
+#: assets/js/builder.js:112
+#: assets/js/dashboard.js:3852
 msgid "DAYS"
 msgstr ""
 
-#: assets/js/builder.js:1
-#: assets/js/dashboard.js:22
+#: assets/js/builder.js:114
+#: assets/js/dashboard.js:3854
 msgid "HOURS"
 msgstr ""
 
-#: assets/js/builder.js:1
-#: assets/js/dashboard.js:22
+#: assets/js/builder.js:116
+#: assets/js/dashboard.js:3856
 msgid "MINUTES"
 msgstr ""
 
-#: assets/js/builder.js:1
-#: assets/js/dashboard.js:22
+#: assets/js/builder.js:118
+#: assets/js/dashboard.js:3858
 msgid "SECONDS"
 msgstr ""
 
-#: assets/js/builder.js:1
-#: assets/js/dashboard.js:22
+#: assets/js/builder.js:123
+#: assets/js/dashboard.js:3863
 msgid "Claim Discount"
 msgstr ""
 
-#: assets/js/builder.js:1
-msgid "Sending…"
-msgstr ""
-
-#: assets/js/builder.js:1
-msgid "Request failed."
-msgstr ""
-
-#: assets/js/builder.js:1
-#: assets/js/dashboard.js:22
+#: assets/js/builder.js:126
+#: assets/js/dashboard.js:3866
 msgid "Upgrade to PRO to use this feature."
 msgstr ""
 
-#: assets/js/builder.js:1
+#: assets/js/builder.js:187
+#: assets/js/builder.js:291
+msgid "Sending…"
+msgstr ""
+
+#: assets/js/builder.js:198
+#: assets/js/builder.js:201
+#: assets/js/builder.js:304
+#: assets/js/builder.js:307
+msgid "Request failed."
+msgstr ""
+
+#: assets/js/builder.js:511
 msgid "Upgrade to pro use this feature."
 msgstr ""
 
-#: assets/js/dashboard.js:15
-msgid "Adds a text field for entering addresses while submitting the form."
-msgstr ""
-
-#: assets/js/dashboard.js:15
-msgid "Integrates a simple captcha field to prevent spam during form submission."
-msgstr ""
-
-#: assets/js/dashboard.js:15
-msgid "Retrieves and displays dynamic data from the website in forms (useful for hidden fields)"
-msgstr ""
-
-#: assets/js/dashboard.js:15
-msgid "Provides a dropdown field listing countries for easy selection."
-msgstr ""
-
-#: assets/js/dashboard.js:15
-msgid "Phone"
-msgstr ""
-
-#: assets/js/dashboard.js:15
-msgid "Creates a field specifically for phone number entries."
-msgstr ""
-
-#: assets/js/dashboard.js:15
-msgid "Prevents users from entering dates in the future."
-msgstr ""
-
-#: assets/js/dashboard.js:15
-msgid "Allows users to input both date and time in a single field."
-msgstr ""
-
-#: assets/js/dashboard.js:15
-msgid "Incorporates a field for users to leave a star rating."
-msgstr ""
-
-#: assets/js/dashboard.js:15
-msgid "Creates a field for users to input International Bank Account Numbers."
-msgstr ""
-
-#: assets/js/dashboard.js:15
-msgid "Website URL"
-msgstr ""
-
-#: assets/js/dashboard.js:15
-msgid "Adds a field for collecting a validated website or URL address."
-msgstr ""
-
-#: assets/js/dashboard.js:15
-msgid "Implements a hidden field to help detect and block spam bots."
-msgstr ""
-
-#: assets/js/dashboard.js:15
-msgid "Adds an invisible field to carry a static or dynamic value along with the form submission."
-msgstr ""
-
-#: assets/js/dashboard.js:15
-msgid "Inserts a visual divider in the form to separate sections."
-msgstr ""
-
-#: assets/js/dashboard.js:15
-#: assets/js/entries.js:439
-msgid "Database Entries"
-msgstr ""
-
-#: assets/js/dashboard.js:15
-msgid "Captures and stores form submissions, with easy data access in the WordPress admin area."
-msgstr ""
-
-#: assets/js/dashboard.js:15
-msgid "Send form submissions to any third-party URL — configure one or more connections per form in the form builder."
-msgstr ""
-
-#: assets/js/dashboard.js:15
-msgid "Send form submissions as a message to a Telegram chat or channel via a bot — configure per form in the form builder."
-msgstr ""
-
-#: assets/js/dashboard.js:22
-msgid "%s is available only in the PRO version"
-msgstr ""
-
-#: assets/js/dashboard.js:22
-#: assets/js/entries.js:418
-msgid "All"
-msgstr ""
-
-#: assets/js/dashboard.js:22
-#: assets/js/dashboard.js:29
-msgid "Free"
-msgstr ""
-
-#: assets/js/dashboard.js:22
-msgid "Pro"
-msgstr ""
-
-#: assets/js/dashboard.js:22
-msgid "All Types"
-msgstr ""
-
-#: assets/js/dashboard.js:22
-msgid "Fields"
-msgstr ""
-
-#: assets/js/dashboard.js:22
-msgid "Features"
-msgstr ""
-
-#: assets/js/dashboard.js:22
-msgid "Integrations"
-msgstr ""
-
-#: assets/js/dashboard.js:22
-msgid "Field"
-msgstr ""
-
-#: assets/js/dashboard.js:22
-msgid "Feature"
-msgstr ""
-
-#: assets/js/dashboard.js:22
-msgid "Integration"
-msgstr ""
-
-#: assets/js/dashboard.js:22
-#: assets/js/dashboard.js:29
-msgid "Active"
-msgstr ""
-
-#: assets/js/dashboard.js:22
-msgid "Inactive"
-msgstr ""
-
-#: assets/js/dashboard.js:22
-msgid "All Addons"
-msgstr ""
-
-#: assets/js/dashboard.js:22
-msgid "Enable the fields, features and integrations you would like to use"
-msgstr ""
-
-#: assets/js/dashboard.js:22
-msgid "Search addons"
-msgstr ""
-
-#: assets/js/dashboard.js:22
-msgid "Enable All"
-msgstr ""
-
-#: assets/js/dashboard.js:22
-msgid "Disable All"
-msgstr ""
-
-#: assets/js/dashboard.js:22
-msgid "Coming Soon"
-msgstr ""
-
-#: assets/js/dashboard.js:22
-msgid "Doc"
-msgstr ""
-
-#: assets/js/dashboard.js:22
-msgid "Video"
-msgstr ""
-
-#: assets/js/dashboard.js:22
-msgid "No addons found. Try adjusting your search or filters."
-msgstr ""
-
-#: assets/js/dashboard.js:22
-msgid "Initial Release"
-msgstr ""
-
-#: assets/js/dashboard.js:22
-msgid "Manage Addons"
-msgstr ""
-
-#: assets/js/dashboard.js:22
-msgid "Manage useful fields, features, and integrations from one place."
-msgstr ""
-
-#: assets/js/dashboard.js:22
-msgid "Open Addons"
-msgstr ""
-
-#: assets/js/dashboard.js:22
-msgid "Get Help"
-msgstr ""
-
-#: assets/js/dashboard.js:22
-msgid "Need a hand? Get dedicated support from our team whenever you need it."
-msgstr ""
-
-#: assets/js/dashboard.js:22
-msgid "Open Help"
-msgstr ""
-
-#: assets/js/dashboard.js:22
-msgid "Supercharge WPForms with 16+ smart fields, features, and powerful integrations. Designed to help you build better forms, collect more useful data, and automate what happens after every submission."
-msgstr ""
-
-#: assets/js/dashboard.js:22
-#: assets/js/dashboard.js:29
-msgid "Explore Addons"
-msgstr ""
-
-#: assets/js/dashboard.js:22
-msgid "Formrio Addons for WPForms - Video Overview"
-msgstr ""
-
-#: assets/js/dashboard.js:22
-msgid "Quick Actions"
-msgstr ""
-
-#: assets/js/dashboard.js:22
-msgid "What’s New"
-msgstr ""
-
-#: assets/js/dashboard.js:22
-msgid "See full changelog"
-msgstr ""
-
-#: assets/js/dashboard.js:22
-msgid "Popular Addons"
-msgstr ""
-
-#: assets/js/dashboard.js:22
-msgid "A few highlights from the toolkit — explore the full catalog on the Addons tab."
-msgstr ""
-
-#: assets/js/dashboard.js:22
-msgid "View all %d addons"
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Get Started Quickly"
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Enable the fields and features you need — no configuration required to begin."
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Need a Custom Solution?"
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "We offer tailored plugin solutions based on your specific needs."
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Request Customization"
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Need a Hand?"
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Our dedicated support team provides fast, friendly and top-notch help."
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Get Support"
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Updated"
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Documentation"
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Step-by-step guides to help you use Formrio Addons for WPForms."
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Read More"
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Email Support"
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Have questions? Get expert help via email."
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Contact Us"
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Live Demo"
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Try all PRO features on a ready-made demo site."
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Try Demo"
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "I have a pre-sale question. How can I get support?"
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "For any pre-sale inquiries, please contact us directly by submitting a form here: %s"
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "I have purchased a plan, but it still shows the free plan. What should I do?"
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "After purchasing the PRO plugin, download and install it on your website. Deactivate the Free plugin first (your data will remain intact). Once the PRO plugin is installed, activate your license key. For details on where to find the download link and license key, refer to the related FAQ."
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Where can I find the PRO download link and license key?"
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "After purchase, you should receive a confirmation email containing the PRO download link and license key. If you did not receive it due to email delivery issues, you can access your PRO download and license key from the %s."
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Can I use the same license key on my production, staging, and development sites?"
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "If you’re using a staging or localhost site alongside your live site, you may use the same license key for all, provided the domain clearly identifies as a dev or staging environment."
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Whitelisted TLDs considered as dev or staging:"
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Whitelisted subdomains considered as dev or staging:"
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Domains using localhost (any port) are also treated as localhost domains."
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "If your dev site’s domain does not match these, you can deactivate the license from the Account page in your WP Admin dashboard, and then reuse it on your staging or dev site."
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Can I try a live demo version of the plugin?"
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Yes! You can try the ready-made live demo of the PRO plugin to explore all features on both Front-End and Back-End. %s"
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Is a trial version of the PRO plugin available?"
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Yes, we offer a 3-day trial period for the PRO plugin, allowing you to test its full capabilities on your website before purchase. No payment method is required. Get your trial here: %s"
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Why should I use the Formrio Addons for WPForms plugin?"
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Formrio Addons for WPForms extends the standard plugin by adding advanced features like new field types, integrations, and conditional logic to enhance your form-building experience."
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Do I need coding skills to use Formrio Addons for WPForms?"
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "No coding knowledge is required. A basic understanding of WordPress and form creation is enough to use all the features effectively."
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Will Formrio Addons for WPForms affect my website’s performance?"
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "No, the plugin is lightweight and optimized for performance, so it should not noticeably slow down your website when configured properly."
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Can I add a Google Drive uploader to my forms?"
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Yes, the plugin lets you integrate a drag-and-drop Google Drive uploader, enabling users to upload files directly to your connected Google Drive."
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Is it possible to create multi-column forms?"
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Yes, you can design multi-column forms to organize fields neatly and improve the visual layout."
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Does the plugin support conditional logic?"
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Yes, you can show or hide fields, sections, or entire forms based on user input, making your forms more interactive and dynamic."
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Can form submissions be stored and viewed in the database?"
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Yes, submission data is stored in your WordPress database and can be managed directly from the admin panel."
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Can I redirect users after form submission?"
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Yes, you can configure redirections to any page or URL after users submit a form."
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Does it integrate with email marketing services?"
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Yes, you can connect your forms with popular email marketing services like MailChimp to automatically add subscribers."
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Can I customize the style of my forms?"
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Yes, the “Form Styler” feature lets you easily customize the appearance of your forms."
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Help & Support"
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Find answers to your questions or get in touch with our support team."
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Quick Help"
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "FAQ"
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Find quick answers to common queries in our FAQ section"
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Video Tutorials"
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Watch our detailed video tutorials to easily master the plugin—from setup to advanced features."
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "What’s New in the Latest Updates"
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Explore the Latest Change Logs for Fresh Insights."
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "New Features"
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Fixes"
-msgstr ""
-
-#: assets/js/dashboard.js:29
-msgid "Enhancements"
-msgstr ""
-
-#: assets/js/dashboard.js:29
+#: assets/js/dashboard.js:2373
 msgid "Home"
 msgstr ""
 
-#: assets/js/dashboard.js:29
+#: assets/js/dashboard.js:2377
 msgid "Addons"
 msgstr ""
 
-#: assets/js/dashboard.js:29
+#: assets/js/dashboard.js:2381
 msgid "Changelog"
 msgstr ""
 
-#: assets/js/dashboard.js:29
+#: assets/js/dashboard.js:2385
 msgid "Help"
 msgstr ""
 
-#: assets/js/dashboard.js:29
+#: assets/js/dashboard.js:2434
 msgid "Settings saved successfully."
 msgstr ""
 
-#: assets/js/dashboard.js:29
+#: assets/js/dashboard.js:2437
 msgid "An error occurred while saving the settings."
 msgstr ""
 
-#: assets/js/entries.js:397
-msgid "Select form"
+#: assets/js/dashboard.js:2608
+msgid "%s is available only in the PRO version"
 msgstr ""
 
-#: assets/js/entries.js:397
-msgid "(no title)"
+#: assets/js/dashboard.js:2647
+#: assets/js/dashboard.js:2678
+#: assets/js/entries.js:46867
+msgid "All"
 msgstr ""
 
-#: assets/js/entries.js:397
-msgid "%d unread"
+#: assets/js/dashboard.js:2651
+#: assets/js/dashboard.js:2972
+msgid "Free"
 msgstr ""
 
-#: assets/js/entries.js:418
-msgid "Search entries"
+#: assets/js/dashboard.js:2655
+#: assets/js/dashboard.js:2799
+#: assets/js/dashboard.js:3298
+msgid "Pro"
 msgstr ""
 
-#: assets/js/entries.js:418
-msgid "Date Range"
+#: assets/js/dashboard.js:2660
+msgid "All Types"
 msgstr ""
 
-#: assets/js/entries.js:418
-msgid "Clear date filter"
+#: assets/js/dashboard.js:2663
+msgid "Fields"
 msgstr ""
 
-#: assets/js/entries.js:418
-msgid "Apply"
+#: assets/js/dashboard.js:2666
+msgid "Features"
 msgstr ""
 
-#: assets/js/entries.js:418
-msgid "%d selected"
+#: assets/js/dashboard.js:2669
+msgid "Integrations"
 msgstr ""
 
-#: assets/js/entries.js:418
-msgid "Mark Read"
+#: assets/js/dashboard.js:2672
+msgid "Field"
 msgstr ""
 
-#: assets/js/entries.js:418
-msgid "Mark Unread"
+#: assets/js/dashboard.js:2673
+msgid "Feature"
 msgstr ""
 
-#: assets/js/entries.js:418
-msgid "Export CSV"
+#: assets/js/dashboard.js:2674
+msgid "Integration"
 msgstr ""
 
-#: assets/js/entries.js:439
-msgid "Submissions"
+#: assets/js/dashboard.js:2681
+#: assets/js/dashboard.js:2964
+msgid "Active"
 msgstr ""
 
-#: assets/js/entries.js:439
-msgid "Submissions (Last 30 Days)"
+#: assets/js/dashboard.js:2685
+msgid "Inactive"
 msgstr ""
 
-#: assets/js/entries.js:439
-msgid "%d total"
+#: assets/js/dashboard.js:2692
+msgid "All Addons"
 msgstr ""
 
-#: assets/js/entries.js:439
-msgid "View details"
+#: assets/js/dashboard.js:2692
+msgid "Enable the fields, features and integrations you would like to use"
 msgstr ""
 
-#: assets/js/entries.js:439
-msgid "Delete entry"
+#: assets/js/dashboard.js:2702
+msgid "Search addons"
 msgstr ""
 
-#: assets/js/entries.js:439
-msgid "No matching entries"
+#: assets/js/dashboard.js:2764
+msgid "Enable All"
 msgstr ""
 
-#: assets/js/entries.js:439
-msgid "No submissions yet"
+#: assets/js/dashboard.js:2769
+msgid "Disable All"
 msgstr ""
 
-#: assets/js/entries.js:439
-msgid "Try adjusting or clearing your search and filters."
+#: assets/js/dashboard.js:2801
+msgid "Coming Soon"
 msgstr ""
 
-#: assets/js/entries.js:439
-msgid "Submissions to this form will appear here as soon as someone fills it out."
+#: assets/js/dashboard.js:2825
+msgid "Doc"
 msgstr ""
 
-#: assets/js/entries.js:439
-msgid "Clear Filters"
+#: assets/js/dashboard.js:2832
+msgid "Video"
 msgstr ""
 
-#: assets/js/entries.js:439
-msgid "Download File"
+#: assets/js/dashboard.js:2840
+msgid "No addons found. Try adjusting your search or filters."
 msgstr ""
 
-#: assets/js/entries.js:439
-msgid "Entry Details"
+#: assets/js/dashboard.js:2862
+msgid "What’s New in the Latest Updates"
 msgstr ""
 
-#: assets/js/entries.js:439
-msgid "No field data available for this entry."
+#: assets/js/dashboard.js:2862
+msgid "Explore the Latest Change Logs for Fresh Insights."
 msgstr ""
 
-#: assets/js/entries.js:439
-msgid "Delete Entry"
+#: assets/js/dashboard.js:2880
+msgid "New Features"
 msgstr ""
 
-#: assets/js/entries.js:439
+#: assets/js/dashboard.js:2889
+msgid "Fixes"
+msgstr ""
+
+#: assets/js/dashboard.js:2898
+msgid "Enhancements"
+msgstr ""
+
+#: assets/js/dashboard.js:2933
+msgid "Get Started Quickly"
+msgstr ""
+
+#: assets/js/dashboard.js:2934
+msgid "Enable the fields and features you need — no configuration required to begin."
+msgstr ""
+
+#: assets/js/dashboard.js:2935
+#: assets/js/dashboard.js:3211
+msgid "Explore Addons"
+msgstr ""
+
+#: assets/js/dashboard.js:2941
+msgid "Need a Custom Solution?"
+msgstr ""
+
+#: assets/js/dashboard.js:2942
+msgid "We offer tailored plugin solutions based on your specific needs."
+msgstr ""
+
+#: assets/js/dashboard.js:2943
+msgid "Request Customization"
+msgstr ""
+
+#: assets/js/dashboard.js:2948
+msgid "Need a Hand?"
+msgstr ""
+
+#: assets/js/dashboard.js:2949
+msgid "Our dedicated support team provides fast, friendly and top-notch help."
+msgstr ""
+
+#: assets/js/dashboard.js:2950
+msgid "Get Support"
+msgstr ""
+
+#: assets/js/dashboard.js:2956
+msgid "Updated"
+msgstr ""
+
+#: assets/js/dashboard.js:2957
+msgid "Documentation"
+msgstr ""
+
+#: assets/js/dashboard.js:2958
+msgid "Step-by-step guides to help you use Formrio Addons for WPForms."
+msgstr ""
+
+#: assets/js/dashboard.js:2959
+msgid "Read More"
+msgstr ""
+
+#: assets/js/dashboard.js:2965
+msgid "Email Support"
+msgstr ""
+
+#: assets/js/dashboard.js:2966
+msgid "Have questions? Get expert help via email."
+msgstr ""
+
+#: assets/js/dashboard.js:2967
+msgid "Contact Us"
+msgstr ""
+
+#: assets/js/dashboard.js:2973
+msgid "Live Demo"
+msgstr ""
+
+#: assets/js/dashboard.js:2974
+msgid "Try all PRO features on a ready-made demo site."
+msgstr ""
+
+#: assets/js/dashboard.js:2975
+msgid "Try Demo"
+msgstr ""
+
+#: assets/js/dashboard.js:2979
+msgid "I have a pre-sale question. How can I get support?"
+msgstr ""
+
+#: assets/js/dashboard.js:2980
+msgid "For any pre-sale inquiries, please contact us directly by submitting a form here: %s"
+msgstr ""
+
+#: assets/js/dashboard.js:2982
+msgid "I have purchased a plan, but it still shows the free plan. What should I do?"
+msgstr ""
+
+#: assets/js/dashboard.js:2983
+msgid "After purchasing the PRO plugin, download and install it on your website. Deactivate the Free plugin first (your data will remain intact). Once the PRO plugin is installed, activate your license key. For details on where to find the download link and license key, refer to the related FAQ."
+msgstr ""
+
+#: assets/js/dashboard.js:2985
+msgid "Where can I find the PRO download link and license key?"
+msgstr ""
+
+#: assets/js/dashboard.js:2986
+msgid "After purchase, you should receive a confirmation email containing the PRO download link and license key. If you did not receive it due to email delivery issues, you can access your PRO download and license key from the %s."
+msgstr ""
+
+#: assets/js/dashboard.js:2988
+msgid "Can I use the same license key on my production, staging, and development sites?"
+msgstr ""
+
+#: assets/js/dashboard.js:2989
+msgid "If you’re using a staging or localhost site alongside your live site, you may use the same license key for all, provided the domain clearly identifies as a dev or staging environment."
+msgstr ""
+
+#: assets/js/dashboard.js:2989
+msgid "Whitelisted TLDs considered as dev or staging:"
+msgstr ""
+
+#: assets/js/dashboard.js:2989
+msgid "Whitelisted subdomains considered as dev or staging:"
+msgstr ""
+
+#: assets/js/dashboard.js:2989
+msgid "Domains using localhost (any port) are also treated as localhost domains."
+msgstr ""
+
+#: assets/js/dashboard.js:2989
+msgid "If your dev site’s domain does not match these, you can deactivate the license from the Account page in your WP Admin dashboard, and then reuse it on your staging or dev site."
+msgstr ""
+
+#: assets/js/dashboard.js:2991
+msgid "Can I try a live demo version of the plugin?"
+msgstr ""
+
+#: assets/js/dashboard.js:2992
+msgid "Yes! You can try the ready-made live demo of the PRO plugin to explore all features on both Front-End and Back-End. %s"
+msgstr ""
+
+#: assets/js/dashboard.js:2994
+msgid "Is a trial version of the PRO plugin available?"
+msgstr ""
+
+#: assets/js/dashboard.js:2995
+msgid "Yes, we offer a 3-day trial period for the PRO plugin, allowing you to test its full capabilities on your website before purchase. No payment method is required. Get your trial here: %s"
+msgstr ""
+
+#: assets/js/dashboard.js:2997
+msgid "Why should I use the Formrio Addons for WPForms plugin?"
+msgstr ""
+
+#: assets/js/dashboard.js:2998
+msgid "Formrio Addons for WPForms extends the standard plugin by adding advanced features like new field types, integrations, and conditional logic to enhance your form-building experience."
+msgstr ""
+
+#: assets/js/dashboard.js:3000
+msgid "Do I need coding skills to use Formrio Addons for WPForms?"
+msgstr ""
+
+#: assets/js/dashboard.js:3001
+msgid "No coding knowledge is required. A basic understanding of WordPress and form creation is enough to use all the features effectively."
+msgstr ""
+
+#: assets/js/dashboard.js:3003
+msgid "Will Formrio Addons for WPForms affect my website’s performance?"
+msgstr ""
+
+#: assets/js/dashboard.js:3004
+msgid "No, the plugin is lightweight and optimized for performance, so it should not noticeably slow down your website when configured properly."
+msgstr ""
+
+#: assets/js/dashboard.js:3006
+msgid "Can I add a Google Drive uploader to my forms?"
+msgstr ""
+
+#: assets/js/dashboard.js:3007
+msgid "Yes, the plugin lets you integrate a drag-and-drop Google Drive uploader, enabling users to upload files directly to your connected Google Drive."
+msgstr ""
+
+#: assets/js/dashboard.js:3009
+msgid "Is it possible to create multi-column forms?"
+msgstr ""
+
+#: assets/js/dashboard.js:3010
+msgid "Yes, you can design multi-column forms to organize fields neatly and improve the visual layout."
+msgstr ""
+
+#: assets/js/dashboard.js:3012
+msgid "Does the plugin support conditional logic?"
+msgstr ""
+
+#: assets/js/dashboard.js:3013
+msgid "Yes, you can show or hide fields, sections, or entire forms based on user input, making your forms more interactive and dynamic."
+msgstr ""
+
+#: assets/js/dashboard.js:3015
+msgid "Can form submissions be stored and viewed in the database?"
+msgstr ""
+
+#: assets/js/dashboard.js:3016
+msgid "Yes, submission data is stored in your WordPress database and can be managed directly from the admin panel."
+msgstr ""
+
+#: assets/js/dashboard.js:3018
+msgid "Can I redirect users after form submission?"
+msgstr ""
+
+#: assets/js/dashboard.js:3019
+msgid "Yes, you can configure redirections to any page or URL after users submit a form."
+msgstr ""
+
+#: assets/js/dashboard.js:3021
+msgid "Does it integrate with email marketing services?"
+msgstr ""
+
+#: assets/js/dashboard.js:3022
+msgid "Yes, you can connect your forms with popular email marketing services like MailChimp to automatically add subscribers."
+msgstr ""
+
+#: assets/js/dashboard.js:3024
+msgid "Can I customize the style of my forms?"
+msgstr ""
+
+#: assets/js/dashboard.js:3025
+msgid "Yes, the “Form Styler” feature lets you easily customize the appearance of your forms."
+msgstr ""
+
+#: assets/js/dashboard.js:3031
+msgid "Help & Support"
+msgstr ""
+
+#: assets/js/dashboard.js:3031
+msgid "Find answers to your questions or get in touch with our support team."
+msgstr ""
+
+#: assets/js/dashboard.js:3058
+msgid "Quick Help"
+msgstr ""
+
+#: assets/js/dashboard.js:3088
+msgid "FAQ"
+msgstr ""
+
+#: assets/js/dashboard.js:3088
+msgid "Find quick answers to common queries in our FAQ section"
+msgstr ""
+
+#: assets/js/dashboard.js:3110
+msgid "Video Tutorials"
+msgstr ""
+
+#: assets/js/dashboard.js:3110
+msgid "Watch our detailed video tutorials to easily master the plugin—from setup to advanced features."
+msgstr ""
+
+#: assets/js/dashboard.js:3156
+msgid "Manage Addons"
+msgstr ""
+
+#: assets/js/dashboard.js:3157
+msgid "Manage useful fields, features, and integrations from one place."
+msgstr ""
+
+#: assets/js/dashboard.js:3158
+msgid "Open Addons"
+msgstr ""
+
+#: assets/js/dashboard.js:3163
+#: assets/js/dashboard.js:3217
+msgid "Get Help"
+msgstr ""
+
+#: assets/js/dashboard.js:3164
+msgid "Need a hand? Get dedicated support from our team whenever you need it."
+msgstr ""
+
+#: assets/js/dashboard.js:3165
+msgid "Open Help"
+msgstr ""
+
+#: assets/js/dashboard.js:3203
+msgid "Supercharge WPForms with 16+ smart fields, features, and powerful integrations. Designed to help you build better forms, collect more useful data, and automate what happens after every submission."
+msgstr ""
+
+#: assets/js/dashboard.js:3221
+msgid "Formrio Addons for WPForms - Video Overview"
+msgstr ""
+
+#: assets/js/dashboard.js:3227
+msgid "Quick Actions"
+msgstr ""
+
+#: assets/js/dashboard.js:3253
+msgid "What’s New"
+msgstr ""
+
+#: assets/js/dashboard.js:3264
+msgid "See full changelog"
+msgstr ""
+
+#: assets/js/dashboard.js:3280
+msgid "Popular Addons"
+msgstr ""
+
+#: assets/js/dashboard.js:3280
+msgid "A few highlights from the toolkit — explore the full catalog on the Addons tab."
+msgstr ""
+
+#: assets/js/dashboard.js:3307
+msgid "View all %d addons"
+msgstr ""
+
+#: assets/js/dashboard.js:3466
+msgid "Adds a text field for entering addresses while submitting the form."
+msgstr ""
+
+#: assets/js/dashboard.js:3473
+msgid "Integrates a simple captcha field to prevent spam during form submission."
+msgstr ""
+
+#: assets/js/dashboard.js:3480
+msgid "Retrieves and displays dynamic data from the website in forms (useful for hidden fields)"
+msgstr ""
+
+#: assets/js/dashboard.js:3487
+msgid "Provides a dropdown field listing countries for easy selection."
+msgstr ""
+
+#: assets/js/dashboard.js:3493
+msgid "Phone"
+msgstr ""
+
+#: assets/js/dashboard.js:3494
+msgid "Creates a field specifically for phone number entries."
+msgstr ""
+
+#: assets/js/dashboard.js:3501
+msgid "Prevents users from entering dates in the future."
+msgstr ""
+
+#: assets/js/dashboard.js:3508
+msgid "Allows users to input both date and time in a single field."
+msgstr ""
+
+#: assets/js/dashboard.js:3515
+msgid "Incorporates a field for users to leave a star rating."
+msgstr ""
+
+#: assets/js/dashboard.js:3522
+msgid "Adds an accessible yes/no choice rendered as selectable buttons."
+msgstr ""
+
+#: assets/js/dashboard.js:3529
+msgid "Creates a field for users to input International Bank Account Numbers."
+msgstr ""
+
+#: assets/js/dashboard.js:3535
+msgid "Website URL"
+msgstr ""
+
+#: assets/js/dashboard.js:3536
+msgid "Adds a field for collecting a validated website or URL address."
+msgstr ""
+
+#: assets/js/dashboard.js:3543
+msgid "Implements a hidden field to help detect and block spam bots."
+msgstr ""
+
+#: assets/js/dashboard.js:3551
+msgid "Adds an invisible field to carry a static or dynamic value along with the form submission."
+msgstr ""
+
+#: assets/js/dashboard.js:3559
+msgid "Inserts a visual divider in the form to separate sections."
+msgstr ""
+
+#: assets/js/dashboard.js:3568
+#: assets/js/entries.js:46282
+msgid "Database Entries"
+msgstr ""
+
+#: assets/js/dashboard.js:3569
+msgid "Captures and stores form submissions, with easy data access in the WordPress admin area."
+msgstr ""
+
+#: assets/js/dashboard.js:3578
+msgid "Send form submissions to any third-party URL — configure one or more connections per form in the form builder."
+msgstr ""
+
+#: assets/js/dashboard.js:3585
+msgid "Send form submissions as a message to a Telegram chat or channel via a bot — configure per form in the form builder."
+msgstr ""
+
+#: assets/js/dashboard.js:3595
+msgid "Password"
+msgstr ""
+
+#: assets/js/dashboard.js:3596
+msgid "Adds a masked password input with a show/hide toggle and an optional minimum length."
+msgstr ""
+
+#: assets/js/dashboard.js:3603
+msgid "Color Picker"
+msgstr ""
+
+#: assets/js/dashboard.js:3604
+msgid "Lets visitors pick a color from a full color picker."
+msgstr ""
+
+#: assets/js/dashboard.js:3611
+msgid "Range Slider"
+msgstr ""
+
+#: assets/js/dashboard.js:3612
+msgid "Lets visitors choose a numeric value with a draggable slider."
+msgstr ""
+
+#: assets/js/dashboard.js:3619
+msgid "File Upload"
+msgstr ""
+
+#: assets/js/dashboard.js:3620
+msgid "A drag-and-drop file upload field with progress and file-type controls."
+msgstr ""
+
+#: assets/js/dashboard.js:3627
+msgid "Image Upload"
+msgstr ""
+
+#: assets/js/dashboard.js:3628
+msgid "A drag-and-drop image upload field with live thumbnails."
+msgstr ""
+
+#: assets/js/dashboard.js:3635
+msgid "Signature"
+msgstr ""
+
+#: assets/js/dashboard.js:3636
+msgid "Lets visitors sign the form with a mouse, finger or stylus."
+msgstr ""
+
+#: assets/js/dashboard.js:3643
+msgid "User Registration"
+msgstr ""
+
+#: assets/js/dashboard.js:3644
+msgid "Create WordPress user accounts from form submissions, with field mapping and roles."
+msgstr ""
+
+#: assets/js/dashboard.js:3651
+msgid "Prepopulate Fields"
+msgstr ""
+
+#: assets/js/dashboard.js:3652
+msgid "Prefill form fields from the logged-in user, URL parameters, post meta and more."
+msgstr ""
+
+#: assets/js/dashboard.js:3659
+msgid "Redirection"
+msgstr ""
+
+#: assets/js/dashboard.js:3660
+msgid "Redirect visitors to a custom URL after a successful submission."
+msgstr ""
+
+#: assets/js/dashboard.js:3667
+msgid "Zapier"
+msgstr ""
+
+#: assets/js/dashboard.js:3668
+msgid "Send submissions to a Zapier Catch Hook — and on to 6,000+ apps — configured per form in the builder."
+msgstr ""
+
+#: assets/js/dashboard.js:3675
+msgid "Mailchimp"
+msgstr ""
+
+#: assets/js/dashboard.js:3676
+msgid "Subscribe form submitters to a Mailchimp audience, with field mapping per form."
+msgstr ""
+
+#: assets/js/dashboard.js:3683
+msgid "Captcha"
+msgstr ""
+
+#: assets/js/dashboard.js:3684
+msgid "Protect forms with Google reCAPTCHA, hCaptcha or Cloudflare Turnstile."
+msgstr ""
+
+#: assets/js/dashboard.js:3731
+msgid "Yes/No Field has been added"
+msgstr ""
+
+#: assets/js/dashboard.js:3737
+msgid "Initial Release"
+msgstr ""
+
+#: assets/js/entries.js:46220
 msgid "Updated successfully."
 msgstr ""
 
-#: assets/js/entries.js:439
+#: assets/js/entries.js:46230
 msgid "Are you sure?"
 msgstr ""
 
-#: assets/js/entries.js:439
+#: assets/js/entries.js:46231
 msgid "This will permanently delete %d entries."
 msgstr ""
 
-#: assets/js/entries.js:439
+#: assets/js/entries.js:46245
 msgid "Deleted successfully."
 msgstr ""
 
-#: assets/js/entries.js:439
+#: assets/js/entries.js:46290
 msgid "Browse, search and export your form submissions."
 msgstr ""
 
-#: assets/js/entries.js:439
+#: assets/js/entries.js:46303
 msgid "To view data, please select a form"
 msgstr ""
 
-#: assets/js/entries.js:439
+#: assets/js/entries.js:46303
 msgid "Once selected, the data will be displayed on the screen. The data can be filtered according to the desired parameters. The data can also be exported into a spreadsheet for further analysis."
 msgstr ""
 
-#: assets/js/frontend.js:1
+#: assets/js/entries.js:46402
+msgid "Submissions"
+msgstr ""
+
+#: assets/js/entries.js:46453
+msgid "Submissions (Last 30 Days)"
+msgstr ""
+
+#: assets/js/entries.js:46455
+msgid "%d total"
+msgstr ""
+
+#: assets/js/entries.js:46548
+#: assets/js/entries.js:46549
+msgid "View details"
+msgstr ""
+
+#: assets/js/entries.js:46559
+#: assets/js/entries.js:46560
+msgid "Delete entry"
+msgstr ""
+
+#: assets/js/entries.js:46607
+msgid "No matching entries"
+msgstr ""
+
+#: assets/js/entries.js:46607
+msgid "No submissions yet"
+msgstr ""
+
+#: assets/js/entries.js:46607
+msgid "Try adjusting or clearing your search and filters."
+msgstr ""
+
+#: assets/js/entries.js:46607
+msgid "Submissions to this form will appear here as soon as someone fills it out."
+msgstr ""
+
+#: assets/js/entries.js:46611
+msgid "Clear Filters"
+msgstr ""
+
+#: assets/js/entries.js:46684
+msgid "Download File"
+msgstr ""
+
+#: assets/js/entries.js:46729
+msgid "Entry Details"
+msgstr ""
+
+#: assets/js/entries.js:46755
+msgid "No field data available for this entry."
+msgstr ""
+
+#: assets/js/entries.js:46765
+msgid "Delete Entry"
+msgstr ""
+
+#: assets/js/entries.js:46793
+#: assets/js/entries.js:46805
+msgid "Select form"
+msgstr ""
+
+#: assets/js/entries.js:46812
+msgid "(no title)"
+msgstr ""
+
+#: assets/js/entries.js:46817
+msgid "%d unread"
+msgstr ""
+
+#: assets/js/entries.js:46886
+msgid "Search entries"
+msgstr ""
+
+#: assets/js/entries.js:46919
+msgid "Date Range"
+msgstr ""
+
+#: assets/js/entries.js:46923
+msgid "Clear date filter"
+msgstr ""
+
+#: assets/js/entries.js:46948
+msgid "Apply"
+msgstr ""
+
+#: assets/js/entries.js:46952
+msgid "%d selected"
+msgstr ""
+
+#: assets/js/entries.js:46956
+msgid "Mark Read"
+msgstr ""
+
+#: assets/js/entries.js:46960
+msgid "Mark Unread"
+msgstr ""
+
+#: assets/js/entries.js:46971
+msgid "Export CSV"
+msgstr ""
+
+#: assets/js/frontend.js:505
+#: assets/js/frontend.js:549
 msgid "Very Bad! 😞"
 msgstr ""
 
-#: assets/js/frontend.js:1
+#: assets/js/frontend.js:508
+#: assets/js/frontend.js:552
 msgid "Bad! 😟"
 msgstr ""
 
-#: assets/js/frontend.js:1
+#: assets/js/frontend.js:511
+#: assets/js/frontend.js:555
 msgid "Okay 😐"
 msgstr ""
 
-#: assets/js/frontend.js:1
+#: assets/js/frontend.js:514
+#: assets/js/frontend.js:558
 msgid "Good! 🙂"
 msgstr ""
 
-#: assets/js/frontend.js:1
+#: assets/js/frontend.js:517
+#: assets/js/frontend.js:561
 msgid "Excellent! 😁"
 msgstr ""
 
-#: assets/js/frontend.js:1
+#: assets/js/frontend.js:520
+#: assets/js/frontend.js:564
 msgid "Please provide a rating."
 msgstr ""

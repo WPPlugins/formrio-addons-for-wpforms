@@ -5,10 +5,16 @@
  * category. Toggle state for every item, regardless of type, persists into
  * one flat `data.addons` array on the `fawpf_settings` option.
  *
+ * Items flagged `isPro: true` are upsell entries: they render with a "Pro"
+ * badge and stay locked until the Premium companion plugin is active and
+ * licensed (it flips `fawpf.isPro` to true). This baseline catalog is what
+ * free users see; the Premium plugin can inject/override entries at runtime
+ * via `fawpf.premiumAddons` (see the merge in getAddons()).
+ *
  * Exported as a function so wp.i18n.__() runs at call time.
  */
 export default function getAddons() {
-    return [
+    const addons = [
 
         // Fields
         {
@@ -72,6 +78,14 @@ export default function getAddons() {
             type: 'field',
             title: wp.i18n.__('Star Rating', 'formrio-addons-for-wpforms'),
             description: wp.i18n.__('Incorporates a field for users to leave a star rating.', 'formrio-addons-for-wpforms'),
+            doc: '#',
+            video: '#',
+        },
+        {
+            key: 'yes-no',
+            type: 'field',
+            title: wp.i18n.__('Yes/No Field', 'formrio-addons-for-wpforms'),
+            description: wp.i18n.__('Adds an accessible yes/no choice rendered as selectable buttons.', 'formrio-addons-for-wpforms'),
             doc: '#',
             video: '#',
         },
@@ -144,5 +158,140 @@ export default function getAddons() {
             doc: '#',
             video: '#',
         },
+
+        // -----------------------------------------------------------------
+        // Premium addons (upsell entries — locked until Premium is active + licensed)
+        // -----------------------------------------------------------------
+        {
+            key: 'password',
+            type: 'field',
+            title: wp.i18n.__('Password', 'formrio-addons-for-wpforms'),
+            description: wp.i18n.__('Adds a masked password input with a show/hide toggle and an optional minimum length.', 'formrio-addons-for-wpforms'),
+            isPro: true,
+            doc: '#',
+            video: '#',
+        },
+        {
+            key: 'color-picker',
+            type: 'field',
+            title: wp.i18n.__('Color Picker', 'formrio-addons-for-wpforms'),
+            description: wp.i18n.__('Lets visitors pick a color from a full color picker.', 'formrio-addons-for-wpforms'),
+            isPro: true,
+            doc: '#',
+            video: '#',
+        },
+        {
+            key: 'range-slider',
+            type: 'field',
+            title: wp.i18n.__('Range Slider', 'formrio-addons-for-wpforms'),
+            description: wp.i18n.__('Lets visitors choose a numeric value with a draggable slider.', 'formrio-addons-for-wpforms'),
+            isPro: true,
+            doc: '#',
+            video: '#',
+        },
+        {
+            key: 'file-upload',
+            type: 'field',
+            title: wp.i18n.__('File Upload', 'formrio-addons-for-wpforms'),
+            description: wp.i18n.__('A drag-and-drop file upload field with progress and file-type controls.', 'formrio-addons-for-wpforms'),
+            isPro: true,
+            doc: '#',
+            video: '#',
+        },
+        {
+            key: 'image-upload',
+            type: 'field',
+            title: wp.i18n.__('Image Upload', 'formrio-addons-for-wpforms'),
+            description: wp.i18n.__('A drag-and-drop image upload field with live thumbnails.', 'formrio-addons-for-wpforms'),
+            isPro: true,
+            doc: '#',
+            video: '#',
+        },
+        {
+            key: 'signature',
+            type: 'field',
+            title: wp.i18n.__('Signature', 'formrio-addons-for-wpforms'),
+            description: wp.i18n.__('Lets visitors sign the form with a mouse, finger or stylus.', 'formrio-addons-for-wpforms'),
+            isPro: true,
+            doc: '#',
+            video: '#',
+        },
+        {
+            key: 'user-registration',
+            type: 'feature',
+            title: wp.i18n.__('User Registration', 'formrio-addons-for-wpforms'),
+            description: wp.i18n.__('Create WordPress user accounts from form submissions, with field mapping and roles.', 'formrio-addons-for-wpforms'),
+            isPro: true,
+            doc: '#',
+            video: '#',
+        },
+        {
+            key: 'pre-populate',
+            type: 'feature',
+            title: wp.i18n.__('Prepopulate Fields', 'formrio-addons-for-wpforms'),
+            description: wp.i18n.__('Prefill form fields from the logged-in user, URL parameters, post meta and more.', 'formrio-addons-for-wpforms'),
+            isPro: true,
+            doc: '#',
+            video: '#',
+        },
+        {
+            key: 'redirection',
+            type: 'feature',
+            title: wp.i18n.__('Redirection', 'formrio-addons-for-wpforms'),
+            description: wp.i18n.__('Redirect visitors to a custom URL after a successful submission.', 'formrio-addons-for-wpforms'),
+            isPro: true,
+            doc: '#',
+            video: '#',
+        },
+        {
+            key: 'zapier',
+            type: 'integration',
+            title: wp.i18n.__('Zapier', 'formrio-addons-for-wpforms'),
+            description: wp.i18n.__('Send submissions to a Zapier Catch Hook — and on to 6,000+ apps — configured per form in the builder.', 'formrio-addons-for-wpforms'),
+            isPro: true,
+            doc: '#',
+            video: '#',
+        },
+        {
+            key: 'mailchimp',
+            type: 'integration',
+            title: wp.i18n.__('Mailchimp', 'formrio-addons-for-wpforms'),
+            description: wp.i18n.__('Subscribe form submitters to a Mailchimp audience, with field mapping per form.', 'formrio-addons-for-wpforms'),
+            isPro: true,
+            doc: '#',
+            video: '#',
+        },
+        {
+            key: 'captcha',
+            type: 'integration',
+            title: wp.i18n.__('Captcha', 'formrio-addons-for-wpforms'),
+            description: wp.i18n.__('Protect forms with Google reCAPTCHA, hCaptcha or Cloudflare Turnstile.', 'formrio-addons-for-wpforms'),
+            isPro: true,
+            doc: '#',
+            video: '#',
+        },
     ];
+
+    // The Premium companion plugin can inject additional entries (or override
+    // the baseline above) at runtime through `fawpf.premiumAddons`, so new
+    // Premium addons ship without needing a free-plugin release.
+    const extra = (window.fawpf && window.fawpf.premiumAddons) || [];
+
+    if (!extra.length) {
+        return addons;
+    }
+
+    const merged = addons.slice();
+
+    extra.forEach(item => {
+        const index = merged.findIndex(addon => addon.key === item.key);
+
+        if (index > -1) {
+            merged[index] = { ...merged[index], ...item };
+        } else {
+            merged.push(item);
+        }
+    });
+
+    return merged;
 }

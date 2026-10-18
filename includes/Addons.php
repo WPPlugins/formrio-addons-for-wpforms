@@ -87,6 +87,10 @@ class Addons
 				'title' => 'Star Rating',
 			],
 			[
+				'key'   => 'yes-no',
+				'title' => 'Yes/No',
+			],
+			[
 				'key'   => 'honeypot',
 				'title' => 'Honeypot',
 			],

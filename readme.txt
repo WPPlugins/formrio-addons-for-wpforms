@@ -4,11 +4,11 @@ Tags: wpforms, wpforms addon, form builder, contact form, database entries
 Requires at least: 5.9
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-The all-in-one enhancement suite for WPForms — 16 free addons, all managed from one dashboard.
+The all-in-one enhancement suite for WPForms — 17 free addons, all managed from one dashboard.
 
 == Description ==
 
@@ -27,6 +27,7 @@ https://youtu.be/Y0JppbubNNM
 * **Restrict Date** (field)
 * **Country List** (field)
 * **Star Rating** (field)
+* **Yes/No Field** (field)
 * **IBAN** (field)
 * **Website / URL** (field)
 * **Simple Captcha** (field)
@@ -78,6 +79,10 @@ Choose a default country, and the field stores the selected value cleanly with t
 = Star Rating =
 
 Let visitors rate anything — products, sessions, support, content — with a clickable star field. Choose from multiple styles and sizes to match your form's look.
+
+= Yes/No Field =
+
+A single-choice field that asks one question and offers two answers — Yes or No — rendered as selectable buttons. Customize both button labels (for example "I agree" / "I don't agree"), choose a horizontal or vertical layout and a solid or outline style, and optionally preselect Yes or No. Built on native radio inputs, so it works with keyboards, screen readers, and the standard required-field validation.
 
 = IBAN =
 
@@ -146,7 +151,7 @@ Push each submission as a formatted message to a Telegram chat or channel:
 
 = Why choose Formrio Addons? =
 
-* **16 free addons, truly modular** — activate only what you need; unused code stays off your site.
+* **17 free addons, truly modular** — activate only what you need; unused code stays off your site.
 * **Native WPForms experience** — addons appear in the standard builder UI with the usual options (labels, descriptions, required, size, CSS classes).
 * **Privacy friendly** — entries live in your own database; no third-party storage required.
 * **Active data controls** — search, filter, status, and CSV export built in.
@@ -237,6 +242,9 @@ The fields are standard WPForms fields, so they respect your existing form logic
 No. Every field, feature, and integration is opt-in from the **Addons** tab, and front-end assets are only loaded on pages that display a WPForms form.
 
 == Changelog ==
+
+= 1.0.1 =
+* **New:** Yes/No Field has been added 
 
 = 1.0.0 =
 * **Initial release**

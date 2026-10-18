@@ -6,6 +6,54 @@ const { isPro, settings } = fawpf;
 
 const $ = jQuery;
 
+// Yes/No field — the builder preview is rendered once from PHP and is never
+// re-fetched when options change, so mirror the addon-specific settings
+// (button text, layout, style, default choice) onto the preview here.
+// WPForms already keeps the shared label/description in sync itself.
+const YesNoPreview = {
+    init: function () {
+        const selector = [
+            '.wpforms-field-option-row-label_yes input',
+            '.wpforms-field-option-row-label_no input',
+            '.wpforms-field-option-row-layout select',
+            '.wpforms-field-option-row-button_style select',
+            '.wpforms-field-option-row-default_selection select',
+        ].join(', ');
+
+        $(document).on('input change', selector, YesNoPreview.render);
+    },
+
+    render: function () {
+        const fieldId = $(this).closest('.wpforms-field-option-row').data('field-id');
+        const $group = $('#wpforms-field-' + fieldId).find('.fawpf-yesno');
+
+        if (!$group.length) {
+            return;
+        }
+
+        const $options = $('#wpforms-field-option-' + fieldId);
+        const yes = $options.find('.wpforms-field-option-row-label_yes input').val() || $group.attr('data-default-yes');
+        const no = $options.find('.wpforms-field-option-row-label_no input').val() || $group.attr('data-default-no');
+        const layout = $options.find('.wpforms-field-option-row-layout select').val();
+        const style = $options.find('.wpforms-field-option-row-button_style select').val();
+        const selected = $options.find('.wpforms-field-option-row-default_selection select').val();
+
+        $group.find('.fawpf-yesno__option[data-value="yes"] .fawpf-yesno__label').text(yes);
+        $group.find('.fawpf-yesno__option[data-value="no"] .fawpf-yesno__label').text(no);
+
+        $group
+            .removeClass('fawpf-yesno--horizontal fawpf-yesno--vertical')
+            .addClass('fawpf-yesno--' + layout);
+
+        $group
+            .removeClass('fawpf-yesno--solid fawpf-yesno--outline')
+            .addClass('fawpf-yesno--' + style);
+
+        $group.find('.fawpf-yesno__option').removeClass('fawpf-yesno__option--selected');
+        $group.find('.fawpf-yesno__option[data-value="' + selected + '"]').addClass('fawpf-yesno__option--selected');
+    },
+};
+
 const Builder = {
 
     init: () => {
@@ -14,6 +62,7 @@ const Builder = {
 
     ready: () => {
         Builder.initDateInputs();
+        YesNoPreview.init();
 
         $(document).on('change', '.wpforms-field-option-row-min_date select', Builder.handleRestrictDate);
         $(document).on('change', '.wpforms-field-option-row-max_date select', Builder.handleRestrictDate);

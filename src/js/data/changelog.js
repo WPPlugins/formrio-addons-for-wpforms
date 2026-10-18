@@ -6,6 +6,15 @@
 export default function getChangelog() {
     return [
         {
+            version: 'v1.0.1',
+            date: '09-10-26',
+            new: [
+                wp.i18n.__('Yes/No Field has been added', 'formrio-addons-for-wpforms'),
+            ],
+            fix: [],
+            enhancement: []
+        },
+        {
             version: 'v1.0.0',
             date: '27-09-26',
             new: [

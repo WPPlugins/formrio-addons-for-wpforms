@@ -2,6 +2,7 @@ import CountryList from "./fields/country-list";
 import Phone from "./fields/phone";
 import DateTime from "./fields/date-time";
 import StarRating from "./fields/star-rating";
+import YesNo from "./fields/yes-no";
 import Captcha from "./fields/captcha";
 import Iban from "./fields/iban";
 import RestrictDate from "./fields/restrict-date";
@@ -22,6 +23,7 @@ import RestrictDate from "./fields/restrict-date";
             DateTime.init();
             Iban.init();
             StarRating.init();
+            YesNo.init();
             RestrictDate.init();
         }
     }
