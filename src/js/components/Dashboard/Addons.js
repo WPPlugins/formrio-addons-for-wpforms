@@ -23,6 +23,7 @@ export default function Addons({ data, setData, initialCategory = 'all' }) {
             'date-time',
             'website-url',
             'hidden-field',
+            'file-upload',
             'entries',
         ],
     } = data;

@@ -4,11 +4,11 @@ Tags: wpforms, wpforms addon, form builder, contact form, database entries
 Requires at least: 5.9
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-The all-in-one enhancement suite for WPForms — 17 free addons, all managed from one dashboard.
+The all-in-one enhancement suite for WPForms — 18 free addons, all managed from one dashboard.
 
 == Description ==
 
@@ -18,6 +18,8 @@ Built as a lightweight layer on top of [WPForms](https://wordpress.org/plugins/w
 
 == VIDEO OVERVIEW ==
 https://youtu.be/Y0JppbubNNM
+
+👁️ [Get PRO](https://wpformrio.com/pricing/?utm_source=readme&utm_medium=org_readme&utm_campaign=wp-formrio) | 🚀 [Docs](https://wpformrio.com/docs)
 
 == Free Addons List ==
 
@@ -35,6 +37,7 @@ https://youtu.be/Y0JppbubNNM
 * **Hidden Field** (field)
 * **Honeypot** (field)
 * **Section Divider** (field)
+* **File Upload** (field)
 * **Database Entries** (feature)
 * **Webhooks** (integration)
 * **Telegram** (integration)
@@ -120,6 +123,17 @@ An invisible anti-spam trap. The field is hidden from real users, but bots that 
 
 Break long forms into clear, readable sections with a heading and description divider between groups of fields.
 
+= File Upload =
+
+Let visitors **upload files directly through your forms** — CVs, documents, images, or any file type you allow. The field renders a styled drop zone where visitors can drag and drop files or click to browse, with client-side validation for file type, size and count before submission.
+
+* Restrict allowed file extensions (e.g. pdf, jpg, docx).
+* Set a maximum file size per file.
+* Accept up to 10 files per field.
+* Optionally attach uploaded files to the form's notification email with the **Add to Email Attachment** toggle.
+* Server-side validation using WordPress core (`wp_handle_upload` and `wp_check_filetype_and_ext`).
+* Uploaded files are stored securely in a protected directory with `.htaccess` rules that prevent direct PHP execution.
+
 = Database Entries =
 
 Capture every submission in a dedicated table inside **your own WordPress database**, then manage it from a standalone admin screen:
@@ -151,7 +165,7 @@ Push each submission as a formatted message to a Telegram chat or channel:
 
 = Why choose Formrio Addons? =
 
-* **17 free addons, truly modular** — activate only what you need; unused code stays off your site.
+* **18 free addons, truly modular** — activate only what you need; unused code stays off your site.
 * **Native WPForms experience** — addons appear in the standard builder UI with the usual options (labels, descriptions, required, size, CSS classes).
 * **Privacy friendly** — entries live in your own database; no third-party storage required.
 * **Active data controls** — search, filter, status, and CSV export built in.
@@ -242,6 +256,9 @@ The fields are standard WPForms fields, so they respect your existing form logic
 No. Every field, feature, and integration is opt-in from the **Addons** tab, and front-end assets are only loaded on pages that display a WPForms form.
 
 == Changelog ==
+
+= 1.0.2 =
+* **New:** File Upload Field has been added 
 
 = 1.0.1 =
 * **New:** Yes/No Field has been added 

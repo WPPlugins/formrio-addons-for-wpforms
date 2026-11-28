@@ -6,6 +6,7 @@ import YesNo from "./fields/yes-no";
 import Captcha from "./fields/captcha";
 import Iban from "./fields/iban";
 import RestrictDate from "./fields/restrict-date";
+import FileUpload from "./fields/file-upload";
 
 
 ; (function ($) {
@@ -25,6 +26,7 @@ import RestrictDate from "./fields/restrict-date";
             StarRating.init();
             YesNo.init();
             RestrictDate.init();
+            FileUpload.init();
         }
     }
 

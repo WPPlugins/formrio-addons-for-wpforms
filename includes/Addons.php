@@ -111,6 +111,10 @@ class Addons
 				'title' => 'Website URL',
 			],
 			[
+				'key'   => 'file-upload',
+				'title' => 'File Upload',
+			],
+			[
 				'key'   => 'webhooks',
 				'title' => 'Webhooks',
 			],

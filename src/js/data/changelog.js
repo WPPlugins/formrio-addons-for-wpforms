@@ -6,6 +6,15 @@
 export default function getChangelog() {
     return [
         {
+            version: 'v1.0.2',
+            date: '20-11-26',
+            new: [
+                wp.i18n.__('File Upload Field has been added', 'formrio-addons-for-wpforms'),
+            ],
+            fix: [],
+            enhancement: []
+        },
+        {
             version: 'v1.0.1',
             date: '09-10-26',
             new: [

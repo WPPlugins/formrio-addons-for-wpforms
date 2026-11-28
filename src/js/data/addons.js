@@ -132,6 +132,14 @@ export default function getAddons() {
             doc: '#',
             video: '#',
         },
+        {
+            key: 'file-upload',
+            type: 'field',
+            title: wp.i18n.__('File Upload', 'formrio-addons-for-wpforms'),
+            description: wp.i18n.__('A drag-and-drop file upload field with file-type and size controls.', 'formrio-addons-for-wpforms'),
+            doc: '#',
+            video: '#',
+        },
         // Features
         {
             key: 'entries',
@@ -185,15 +193,6 @@ export default function getAddons() {
             type: 'field',
             title: wp.i18n.__('Range Slider', 'formrio-addons-for-wpforms'),
             description: wp.i18n.__('Lets visitors choose a numeric value with a draggable slider.', 'formrio-addons-for-wpforms'),
-            isPro: true,
-            doc: '#',
-            video: '#',
-        },
-        {
-            key: 'file-upload',
-            type: 'field',
-            title: wp.i18n.__('File Upload', 'formrio-addons-for-wpforms'),
-            description: wp.i18n.__('A drag-and-drop file upload field with progress and file-type controls.', 'formrio-addons-for-wpforms'),
             isPro: true,
             doc: '#',
             video: '#',
