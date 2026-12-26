@@ -2,9 +2,9 @@
 Contributors: ataurwp
 Tags: wpforms, wpforms addon, form builder, contact form, database entries
 Requires at least: 5.9
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.2
+Stable tag: 1.0.3
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -256,6 +256,11 @@ The fields are standard WPForms fields, so they respect your existing form logic
 No. Every field, feature, and integration is opt-in from the **Addons** tab, and front-end assets are only loaded on pages that display a WPForms form.
 
 == Changelog ==
+
+= 1.0.3 =
+* **Fix:** File Upload: uploaded file data is now sanitized and verified before processing
+* **Fix:** Database Entries: database queries updated to meet WordPress coding standards
+* **Enhancement:** Admin screens now use createRoot(), ready for React 19 in upcoming WordPress versions
 
 = 1.0.2 =
 * **New:** File Upload Field has been added 

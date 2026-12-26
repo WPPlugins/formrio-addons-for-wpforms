@@ -89,6 +89,8 @@ class Entries
         $form_name = get_the_title($form_id);
         $now       = current_time('mysql');
 
+        // Custom plugin table — no core API exists for it.
+        // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery
         $wpdb->insert(
             $this->table(),
             array(
@@ -400,8 +402,8 @@ class Entries
 
         $table = esc_sql($this->table());
 
-     // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching
-        $row = $wpdb->get_row($wpdb->prepare("SELECT * FROM {$table} WHERE id = %d", $id), ARRAY_A); // phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared
+        // Custom plugin table; $table is esc_sql()'d, the id goes through prepare().
+        $row = $wpdb->get_row($wpdb->prepare("SELECT * FROM {$table} WHERE id = %d", $id), ARRAY_A); // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching, WordPress.DB.PreparedSQL.InterpolatedNotPrepared
 
         if (! $row) {
             wp_send_json_error(array('message' => __('Entry not found.', 'formrio-addons-for-wpforms')));
@@ -409,6 +411,8 @@ class Entries
 
         // Opening an entry is the explicit "read" action — mark it now.
         if (0 === (int) $row['status']) {
+            // Custom plugin table — no core API; nothing to cache on a write.
+            // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching
             $wpdb->update(
                 $table,
                 array('status' => 1, 'updated_at' => current_time('mysql')),
@@ -454,13 +458,16 @@ class Entries
         $table        = esc_sql($this->table());
         $placeholders = implode(',', array_fill(0, count($ids), '%d'));
 
-     // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching
+        // Custom plugin table; $table is esc_sql()'d and $placeholders is a
+        // generated list of %d tokens — every value goes through prepare().
+        // phpcs:disable WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching, WordPress.DB.PreparedSQL.InterpolatedNotPrepared
         $wpdb->query(
             $wpdb->prepare(
                 "UPDATE {$table} SET status = %d, updated_at = %s WHERE id IN ({$placeholders})",
                 array_merge(array($status, current_time('mysql')), $ids)
             )
         );
+        // phpcs:enable WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching, WordPress.DB.PreparedSQL.InterpolatedNotPrepared
 
         wp_send_json_success();
     }

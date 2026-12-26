@@ -115,7 +115,7 @@ class Enqueue
 	{
 		wp_enqueue_style('fawpf-builder', FAWPF_URL . '/assets/css/builder.css', array(), time());
 
-		wp_enqueue_script('fawpf-builder', FAWPF_URL . '/assets/js/builder.js', array('jquery'), time(), true);
+		wp_enqueue_script('fawpf-builder', FAWPF_URL . '/assets/js/builder.js', array('jquery', 'wp-element', 'wp-i18n'), time(), true);
 	}
 
 	/**

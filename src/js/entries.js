@@ -1,10 +1,11 @@
 import Entries from "./components/Entries";
+import { mount } from "./includes/render";
 
 const app = {
     init: () => {
         const element = document.getElementById('fawpf-entries');
         if (element) {
-            ReactDOM.render(<Entries/>, element);
+            mount(<Entries/>, element);
         }
     },
 }

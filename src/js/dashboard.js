@@ -1,4 +1,5 @@
 import Dashboard from "./components/Dashboard";
+import { mount } from "./includes/render";
 
 const $ = jQuery;
 
@@ -8,7 +9,7 @@ const app = {
         const element = document.getElementById('fawpf-dashboard');
 
         if (element) {
-            ReactDOM.render(<Dashboard />, element);
+            mount(<Dashboard />, element);
         }
     },
 

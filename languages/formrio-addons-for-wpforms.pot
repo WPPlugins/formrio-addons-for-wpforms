@@ -2,14 +2,14 @@
 # This file is distributed under the GPLv2.
 msgid ""
 msgstr ""
-"Project-Id-Version: Formrio Addons for WPForms 1.0.2\n"
+"Project-Id-Version: Formrio Addons for WPForms 1.0.3\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/formrio-addons-for-wpforms\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-28T05:23:43+00:00\n"
+"POT-Creation-Date: 2026-12-26T11:29:15+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.11.0\n"
 "X-Domain: formrio-addons-for-wpforms\n"
@@ -216,7 +216,7 @@ msgid "IP Address"
 msgstr ""
 
 #: includes/addons/dynamic-text.php:96
-#: includes/Entries.php:613
+#: includes/Entries.php:620
 #: assets/js/entries.js:439
 msgid "Date"
 msgstr ""
@@ -361,83 +361,83 @@ msgstr ""
 msgid "File Upload"
 msgstr ""
 
-#: includes/addons/file-upload.php:144
+#: includes/addons/file-upload.php:204
 msgid "Allowed File Extensions"
 msgstr ""
 
-#: includes/addons/file-upload.php:145
+#: includes/addons/file-upload.php:205
 msgid "Enter allowed file extensions separated by commas. Leave blank to allow all WordPress-safe file types."
 msgstr ""
 
-#: includes/addons/file-upload.php:173
+#: includes/addons/file-upload.php:233
 msgid "Max File Size (MB)"
 msgstr ""
 
 #. translators: %d: server max upload size in MB
-#: includes/addons/file-upload.php:175
+#: includes/addons/file-upload.php:235
 msgid "Maximum file size in megabytes. Your server allows up to %d MB."
 msgstr ""
 
-#: includes/addons/file-upload.php:201
+#: includes/addons/file-upload.php:261
 msgid "Max Number of Files"
 msgstr ""
 
-#: includes/addons/file-upload.php:202
+#: includes/addons/file-upload.php:262
 msgid "Maximum number of files a visitor can upload in this field (1-10)."
 msgstr ""
 
-#: includes/addons/file-upload.php:237
+#: includes/addons/file-upload.php:297
 msgid "Add to Email Attachment"
 msgstr ""
 
-#: includes/addons/file-upload.php:238
+#: includes/addons/file-upload.php:298
 msgid "When enabled, uploaded files will be attached to the notification email sent for this form."
 msgstr ""
 
-#: includes/addons/file-upload.php:276
-#: includes/addons/file-upload.php:320
+#: includes/addons/file-upload.php:336
+#: includes/addons/file-upload.php:380
 msgid "Drop files here or click to upload"
 msgstr ""
 
 #. translators: 1: allowed extensions, 2: max file size, 3: max number of files
-#: includes/addons/file-upload.php:280
+#: includes/addons/file-upload.php:340
 msgid "Allowed: %1$s | Max size: %2$d MB | Max files: %3$d"
 msgstr ""
 
-#: includes/addons/file-upload.php:318
+#: includes/addons/file-upload.php:378
 msgid "Click or drag files to upload"
 msgstr ""
 
 #. translators: 1: allowed extensions, 2: max file size
-#: includes/addons/file-upload.php:324
+#: includes/addons/file-upload.php:384
 msgid "Allowed: %1$s | Max size: %2$d MB"
 msgstr ""
 
 #. translators: %d: max number of files
-#: includes/addons/file-upload.php:331
+#: includes/addons/file-upload.php:391
 msgid "Max files: %d"
 msgstr ""
 
 #. translators: %d: maximum number of files
-#: includes/addons/file-upload.php:390
+#: includes/addons/file-upload.php:449
 msgid "You can upload a maximum of %d file(s)."
 msgstr ""
 
-#: includes/addons/file-upload.php:414
+#: includes/addons/file-upload.php:473
 msgid "There was an error uploading your file. Please try again."
 msgstr ""
 
 #. translators: %d: maximum file size in MB
-#: includes/addons/file-upload.php:422
+#: includes/addons/file-upload.php:481
 msgid "File size exceeds the maximum allowed size of %d MB."
 msgstr ""
 
 #. translators: %s: allowed extensions
-#: includes/addons/file-upload.php:433
+#: includes/addons/file-upload.php:492
 msgid "File type not allowed. Accepted types: %s"
 msgstr ""
 
-#: includes/addons/file-upload.php:446
+#: includes/addons/file-upload.php:505
 msgid "The uploaded file could not be verified. Please try a different file."
 msgstr ""
 
@@ -877,7 +877,7 @@ msgstr ""
 #. translators: %s: field ID.
 #: includes/addons/telegram.php:259
 #: includes/addons/webhooks.php:263
-#: includes/Entries.php:227
+#: includes/Entries.php:229
 msgid "Field #%s"
 msgstr ""
 
@@ -895,23 +895,23 @@ msgstr ""
 
 #: includes/addons/telegram.php:314
 #: includes/addons/webhooks.php:360
-#: includes/Entries.php:257
-#: includes/Entries.php:307
-#: includes/Entries.php:386
-#: includes/Entries.php:438
-#: includes/Entries.php:475
-#: includes/Entries.php:511
+#: includes/Entries.php:259
+#: includes/Entries.php:309
+#: includes/Entries.php:388
+#: includes/Entries.php:442
+#: includes/Entries.php:482
+#: includes/Entries.php:518
 msgid "Invalid nonce."
 msgstr ""
 
 #: includes/addons/telegram.php:318
 #: includes/addons/webhooks.php:364
-#: includes/Entries.php:261
-#: includes/Entries.php:311
-#: includes/Entries.php:390
-#: includes/Entries.php:442
-#: includes/Entries.php:479
-#: includes/Entries.php:515
+#: includes/Entries.php:263
+#: includes/Entries.php:313
+#: includes/Entries.php:392
+#: includes/Entries.php:446
+#: includes/Entries.php:486
+#: includes/Entries.php:522
 msgid "You do not have permission to do this."
 msgstr ""
 
@@ -1071,7 +1071,7 @@ msgid "Formrio Addons"
 msgstr ""
 
 #: includes/Admin.php:61
-#: includes/Entries.php:136
+#: includes/Entries.php:138
 msgid "FAWPF!"
 msgstr ""
 
@@ -1099,53 +1099,53 @@ msgstr ""
 msgid "You do not have permission to update this player"
 msgstr ""
 
-#: includes/Entries.php:132
-#: includes/Entries.php:135
+#: includes/Entries.php:134
+#: includes/Entries.php:137
 #: assets/js/entries.js:439
 msgid "Entries"
 msgstr ""
 
-#: includes/Entries.php:148
+#: includes/Entries.php:150
 msgid "You do not have permission to access this page."
 msgstr ""
 
-#: includes/Entries.php:398
+#: includes/Entries.php:400
 msgid "Invalid entry ID."
 msgstr ""
 
-#: includes/Entries.php:407
+#: includes/Entries.php:409
 msgid "Entry not found."
 msgstr ""
 
-#: includes/Entries.php:451
-#: includes/Entries.php:487
+#: includes/Entries.php:455
+#: includes/Entries.php:494
 msgid "No entries selected."
 msgstr ""
 
-#: includes/Entries.php:570
+#: includes/Entries.php:577
 msgid "Invalid or expired export link."
 msgstr ""
 
-#: includes/Entries.php:574
+#: includes/Entries.php:581
 msgid "You do not have permission to export this data."
 msgstr ""
 
-#: includes/Entries.php:590
+#: includes/Entries.php:597
 msgid "Please select a form to export."
 msgstr ""
 
-#: includes/Entries.php:613
+#: includes/Entries.php:620
 #: assets/js/entries.js:439
 msgid "Status"
 msgstr ""
 
-#: includes/Entries.php:624
+#: includes/Entries.php:631
 #: assets/js/entries.js:418
 #: assets/js/entries.js:439
 msgid "Read"
 msgstr ""
 
-#: includes/Entries.php:624
+#: includes/Entries.php:631
 #: assets/js/entries.js:418
 #: assets/js/entries.js:439
 msgid "Unread"
@@ -2296,16 +2296,16 @@ msgid "Claim Discount"
 msgstr ""
 
 #: assets/js/builder.js:1
+#: assets/js/dashboard.js:22
+msgid "Upgrade to PRO to use this feature."
+msgstr ""
+
+#: assets/js/builder.js:1
 msgid "Sending…"
 msgstr ""
 
 #: assets/js/builder.js:1
 msgid "Request failed."
-msgstr ""
-
-#: assets/js/builder.js:1
-#: assets/js/dashboard.js:22
-msgid "Upgrade to PRO to use this feature."
 msgstr ""
 
 #: assets/js/builder.js:1
@@ -2574,6 +2574,18 @@ msgstr ""
 
 #: assets/js/dashboard.js:22
 msgid "No addons found. Try adjusting your search or filters."
+msgstr ""
+
+#: assets/js/dashboard.js:22
+msgid "File Upload: uploaded file data is now sanitized and verified before processing"
+msgstr ""
+
+#: assets/js/dashboard.js:22
+msgid "Database Entries: database queries updated to meet WordPress coding standards"
+msgstr ""
+
+#: assets/js/dashboard.js:22
+msgid "Admin screens now use createRoot(), ready for React 19 in upcoming WordPress versions"
 msgstr ""
 
 #: assets/js/dashboard.js:22

@@ -1,3 +1,5 @@
+import { mount, unmount } from "./render";
+
 const { useEffect, useState } = React;
 
 function ProModal({ text, isDismissable = true }) {
@@ -5,7 +7,7 @@ function ProModal({ text, isDismissable = true }) {
 
     useEffect(() => {
         if (!isOpen) {
-            ReactDOM.unmountComponentAtNode(document.getElementById('fawpf-pro-modal'));
+            unmount(document.getElementById('fawpf-pro-modal'));
         }
     }, [isOpen]);
 
@@ -121,5 +123,5 @@ export default function ShowProModal(text = wp.i18n.__('Upgrade to PRO to use th
         document.body.appendChild(element);
     }
 
-    ReactDOM.render(<ProModal text={text} />, element);
+    mount(<ProModal text={text} />, element);
 }

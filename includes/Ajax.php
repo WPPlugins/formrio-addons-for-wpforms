@@ -238,12 +238,15 @@ class Ajax
 			$insert_data['id'] = $id;
 		}
 
+		// Custom plugin table — no core API exists for it; nothing to cache on a write.
+		// phpcs:disable WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching
 		if ($id > 0 && empty($data)) {
 			$wpdb->update($table, $insert_data, array('id' => $id));
 		} else {
 			$wpdb->insert($table, $insert_data);
 			$id = $wpdb->insert_id;
 		}
+		// phpcs:enable WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching
 
 		$insert_data['id'] = $id;
 

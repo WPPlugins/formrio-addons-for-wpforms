@@ -498,12 +498,14 @@ function fawpf_get_entries($id = false)
 	$table_name = esc_sql($wpdb->prefix . 'fawpf_entries');
 
 	if ($id) {
-		$entry = $wpdb->get_row($wpdb->prepare("SELECT * FROM $table_name WHERE id = %d", $id), ARRAY_A); // phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared
+		// Custom plugin table; $table_name is esc_sql()'d, the id goes through prepare().
+		$entry = $wpdb->get_row($wpdb->prepare("SELECT * FROM $table_name WHERE id = %d", $id), ARRAY_A); // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching, WordPress.DB.PreparedSQL.InterpolatedNotPrepared
 
 		return fawpf_get_formatted_entry($entry);
 	}
 
-	$entries = $wpdb->get_results("SELECT * FROM $table_name", ARRAY_A); // phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared
+	// Custom plugin table; $table_name is esc_sql()'d and the query takes no input.
+	$entries = $wpdb->get_results("SELECT * FROM $table_name", ARRAY_A); // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching, WordPress.DB.PreparedSQL.InterpolatedNotPrepared
 
 	$formatted_entries = array();
 

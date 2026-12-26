@@ -112,6 +112,66 @@ class FAWPF_Field_File_Upload extends \WPForms_Field
 	}
 
 	/**
+	 * Read and sanitize the uploaded files for one field from $_FILES.
+	 *
+	 * Returns the same name/type/tmp_name/error/size layout PHP uses for a
+	 * multi-file input, with empty slots dropped. WPForms verifies its own
+	 * nonce before validate() and format() run, so no nonce check here.
+	 *
+	 * @param string $input_name The file input's name attribute (without []).
+	 * @return array Empty array when no files were submitted.
+	 */
+	private function get_uploaded_files($input_name)
+	{
+		// phpcs:disable WordPress.Security.NonceVerification.Missing
+		if (empty($_FILES[$input_name]['name']) || ! is_array($_FILES[$input_name]['name'])) {
+			return [];
+		}
+
+		$files = [
+			'name'     => [],
+			'type'     => [],
+			'tmp_name' => [],
+			'error'    => [],
+			'size'     => [],
+		];
+
+		$count = count($_FILES[$input_name]['name']);
+
+		for ($i = 0; $i < $count; $i++) {
+			$name = isset($_FILES[$input_name]['name'][$i]) ? sanitize_file_name($_FILES[$input_name]['name'][$i]) : '';
+
+			// Skip empty slots (no file chosen).
+			if ('' === $name) {
+				continue;
+			}
+
+			$error = isset($_FILES[$input_name]['error'][$i]) ? absint($_FILES[$input_name]['error'][$i]) : UPLOAD_ERR_NO_FILE;
+
+			// tmp_name is a server path PHP generated, not visitor input; no
+			// sanitizer fits it (wp_unslash() would break Windows paths). It is
+			// verified with is_uploaded_file() instead.
+			// phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized
+			$tmp_name = isset($_FILES[$input_name]['tmp_name'][$i]) ? (string) $_FILES[$input_name]['tmp_name'][$i] : '';
+
+			// Drop anything PHP didn't actually receive in this request.
+			// Failed uploads are kept so validate() can report the error.
+			if (UPLOAD_ERR_OK === $error && ! is_uploaded_file($tmp_name)) {
+				continue;
+			}
+
+			$files['name'][]     = $name;
+			$files['type'][]     = isset($_FILES[$input_name]['type'][$i]) ? sanitize_mime_type($_FILES[$input_name]['type'][$i]) : '';
+			$files['tmp_name'][] = $tmp_name;
+			$files['error'][]    = $error;
+			$files['size'][]     = isset($_FILES[$input_name]['size'][$i]) ? absint($_FILES[$input_name]['size'][$i]) : 0;
+		}
+		// phpcs:enable WordPress.Security.NonceVerification.Missing
+
+		return empty($files['name']) ? [] : $files;
+	}
+
+	/**
 	 * Get the server's maximum upload size in MB.
 	 *
 	 * @return int
@@ -366,7 +426,8 @@ class FAWPF_Field_File_Upload extends \WPForms_Field
 		$input_name = 'fawpf_file_upload_' . absint($form_id) . '_' . absint($field_id);
 
 		// Check if files were uploaded.
-		$has_files = ! empty($_FILES[$input_name]) && ! empty($_FILES[$input_name]['name'][0]); // phpcs:ignore WordPress.Security.NonceVerification.Missing
+		$files     = $this->get_uploaded_files($input_name);
+		$has_files = ! empty($files['name']);
 
 		// Required validation.
 		if (! empty($field['required']) && ! $has_files) {
@@ -378,8 +439,6 @@ class FAWPF_Field_File_Upload extends \WPForms_Field
 			return;
 		}
 
-		// phpcs:ignore WordPress.Security.NonceVerification.Missing
-		$files      = $_FILES[$input_name];
 		$file_count = count($files['name']);
 
 		// Max files check.
@@ -458,7 +517,8 @@ class FAWPF_Field_File_Upload extends \WPForms_Field
 		$field      = $form_data['fields'][$field_id];
 		$name       = ! empty($field['label']) ? $field['label'] : '';
 		$input_name = 'fawpf_file_upload_' . $form_id . '_' . absint($field_id);
-		$has_files  = ! empty($_FILES[$input_name]) && ! empty($_FILES[$input_name]['name'][0]); // phpcs:ignore WordPress.Security.NonceVerification.Missing
+		$files      = $this->get_uploaded_files($input_name);
+		$has_files  = ! empty($files['name']);
 
 		if (! $has_files) {
 			wpforms()->obj('process')->fields[$field_id] = [
@@ -470,8 +530,6 @@ class FAWPF_Field_File_Upload extends \WPForms_Field
 			return;
 		}
 
-		// phpcs:ignore WordPress.Security.NonceVerification.Missing
-		$files      = $_FILES[$input_name];
 		$file_count = count($files['name']);
 		$file_urls  = [];
 

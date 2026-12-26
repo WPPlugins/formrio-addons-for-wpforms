@@ -4,7 +4,7 @@
  * Plugin Name: Formrio Addons for WPForms
  * Plugin URI: https://wordpress.org/plugins/formrio-addons-for-wpforms/
  * Description: All-in-one enhancement suite to supercharge WPForms.
- * Version:     1.0.2
+ * Version:     1.0.3
  * Author:      Ataur Rahman
  * Author URI:  https://profiles.wordpress.org/ataurwp/
  * License: GPLv2
@@ -20,7 +20,7 @@ if (! defined('ABSPATH')) {
 }
 
 /** define constants */
-define( 'FAWPF_VERSION', '1.0.2' );
+define( 'FAWPF_VERSION', '1.0.3' );
 define('FAWPF_DB_VERSION', '1.0.0');
 define('FAWPF_FILE', __FILE__);
 define('FAWPF_PATH', dirname(FAWPF_FILE));
